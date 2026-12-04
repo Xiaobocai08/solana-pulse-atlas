@@ -1,0 +1,6020 @@
+{
+  "schemaVersion": 1,
+  "startedAt": "2026-12-04T15:20:37.303Z",
+  "capturedAt": "2026-12-04T15:24:43.453Z",
+  "sources": {
+    "new": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools?page=1",
+      "capturedAt": "2026-12-04T15:20:38.088Z",
+      "httpDate": "Fri, 04 Dec 2026 15:20:37 GMT"
+    },
+    "trending": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/trending_pools?page=1",
+      "capturedAt": "2026-12-04T15:21:44.798Z",
+      "httpDate": "Fri, 04 Dec 2026 15:21:44 GMT"
+    },
+    "top": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools?page=1",
+      "capturedAt": "2026-12-04T15:21:51.099Z",
+      "httpDate": "Fri, 04 Dec 2026 15:21:50 GMT"
+    },
+    "raydium": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/raydium/pools?page=1",
+      "capturedAt": "2026-12-04T15:21:57.481Z",
+      "httpDate": "Fri, 04 Dec 2026 15:21:57 GMT"
+    },
+    "pumpswap": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/pumpswap/pools?page=1",
+      "capturedAt": "2026-12-04T15:22:03.361Z",
+      "httpDate": "Fri, 04 Dec 2026 15:22:03 GMT"
+    },
+    "pump-fun": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/pump-fun/pools?page=1",
+      "capturedAt": "2026-12-04T15:22:09.737Z",
+      "httpDate": "Fri, 04 Dec 2026 15:22:09 GMT"
+    },
+    "meteora": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/meteora/pools?page=1",
+      "capturedAt": "2026-12-04T15:22:16.414Z",
+      "httpDate": "Fri, 04 Dec 2026 15:22:16 GMT"
+    },
+    "orca": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/dexes/orca/pools?page=1",
+      "capturedAt": "2026-12-04T15:22:22.349Z",
+      "httpDate": "Fri, 04 Dec 2026 15:22:22 GMT"
+    },
+    "panel": {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+      "capturedAt": "2026-12-04T15:23:29.474Z",
+      "httpDate": "Fri, 04 Dec 2026 15:23:29 GMT"
+    },
+    "markets": {
+      "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&category=solana-ecosystem&per_page=250&page=1&price_change_percentage=24h,7d,30d",
+      "capturedAt": "2026-12-04T15:23:31.573Z",
+      "httpDate": "Fri, 04 Dec 2026 15:23:30 GMT"
+    },
+    "history-solana": {
+      "url": "https://api.coingecko.com/api/v3/coins/solana/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:04:13.211Z",
+      "httpDate": "Fri, 04 Dec 2026 15:04:13 GMT"
+    },
+    "history-pyth-network": {
+      "url": "https://api.coingecko.com/api/v3/coins/pyth-network/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:05:13.936Z",
+      "httpDate": "Fri, 04 Dec 2026 15:05:13 GMT"
+    },
+    "history-jupiter-exchange-solana": {
+      "url": "https://api.coingecko.com/api/v3/coins/jupiter-exchange-solana/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:05:14.608Z",
+      "httpDate": "Fri, 04 Dec 2026 15:05:14 GMT"
+    },
+    "history-raydium": {
+      "url": "https://api.coingecko.com/api/v3/coins/raydium/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:06:29.080Z",
+      "httpDate": "Fri, 04 Dec 2026 15:06:28 GMT"
+    },
+    "history-orca": {
+      "url": "https://api.coingecko.com/api/v3/coins/orca/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:06:29.904Z",
+      "httpDate": "Fri, 04 Dec 2026 15:06:29 GMT"
+    },
+    "history-render-token": {
+      "url": "https://api.coingecko.com/api/v3/coins/render-token/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:07:46.827Z",
+      "httpDate": "Fri, 04 Dec 2026 15:07:46 GMT"
+    },
+    "history-grass": {
+      "url": "https://api.coingecko.com/api/v3/coins/grass/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:07:47.808Z",
+      "httpDate": "Fri, 04 Dec 2026 15:07:47 GMT"
+    },
+    "history-helium": {
+      "url": "https://api.coingecko.com/api/v3/coins/helium/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:08:50.838Z",
+      "httpDate": "Fri, 04 Dec 2026 15:08:50 GMT"
+    },
+    "history-jito-staked-sol": {
+      "url": "https://api.coingecko.com/api/v3/coins/jito-staked-sol/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:08:51.837Z",
+      "httpDate": "Fri, 04 Dec 2026 15:08:51 GMT"
+    },
+    "history-msol": {
+      "url": "https://api.coingecko.com/api/v3/coins/msol/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:10:28.147Z",
+      "httpDate": "Fri, 04 Dec 2026 15:10:28 GMT"
+    },
+    "history-jupiter-staked-sol": {
+      "url": "https://api.coingecko.com/api/v3/coins/jupiter-staked-sol/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:10:28.903Z",
+      "httpDate": "Fri, 04 Dec 2026 15:10:28 GMT"
+    },
+    "history-bonk": {
+      "url": "https://api.coingecko.com/api/v3/coins/bonk/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:11:31.786Z",
+      "httpDate": "Fri, 04 Dec 2026 15:11:31 GMT"
+    },
+    "history-dogwifcoin": {
+      "url": "https://api.coingecko.com/api/v3/coins/dogwifcoin/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:11:32.478Z",
+      "httpDate": "Fri, 04 Dec 2026 15:11:32 GMT"
+    },
+    "history-fartcoin": {
+      "url": "https://api.coingecko.com/api/v3/coins/fartcoin/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:12:35.884Z",
+      "httpDate": "Fri, 04 Dec 2026 15:12:35 GMT"
+    },
+    "history-usd-coin": {
+      "url": "https://api.coingecko.com/api/v3/coins/usd-coin/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:12:36.673Z",
+      "httpDate": "Fri, 04 Dec 2026 15:12:36 GMT"
+    },
+    "history-tether": {
+      "url": "https://api.coingecko.com/api/v3/coins/tether/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:13:39.928Z",
+      "httpDate": "Fri, 04 Dec 2026 15:13:39 GMT"
+    },
+    "history-pax-gold": {
+      "url": "https://api.coingecko.com/api/v3/coins/pax-gold/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:13:40.741Z",
+      "httpDate": "Fri, 04 Dec 2026 15:13:40 GMT"
+    },
+    "history-ondo-us-dollar-yield": {
+      "url": "https://api.coingecko.com/api/v3/coins/ondo-us-dollar-yield/market_chart?vs_currency=usd&days=8&interval=daily",
+      "capturedAt": "2026-12-04T15:15:31.780Z",
+      "httpDate": "Fri, 04 Dec 2026 15:15:31 GMT"
+    },
+    "treasury-bitcoin": {
+      "url": "https://api.coingecko.com/api/v3/companies/public_treasury/bitcoin",
+      "capturedAt": "2026-12-04T15:23:33.571Z",
+      "httpDate": "Fri, 04 Dec 2026 15:23:33 GMT"
+    },
+    "treasury-ethereum": {
+      "url": "https://api.coingecko.com/api/v3/companies/public_treasury/ethereum",
+      "capturedAt": "2026-12-04T15:23:36.539Z",
+      "httpDate": "Fri, 04 Dec 2026 15:23:36 GMT"
+    },
+    "treasury-solana": {
+      "url": "https://api.coingecko.com/api/v3/companies/public_treasury/solana",
+      "capturedAt": "2026-12-04T15:23:39.481Z",
+      "httpDate": "Fri, 04 Dec 2026 15:23:39 GMT"
+    },
+    "spot": {
+      "url": "https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana&vs_currencies=usd&include_last_updated_at=true",
+      "capturedAt": "2026-12-04T15:24:43.453Z",
+      "httpDate": "Fri, 04 Dec 2026 15:24:43 GMT"
+    }
+  },
+  "coverage": [
+    {
+      "feed": "new",
+      "returned": 20,
+      "usable": 20
+    },
+    {
+      "feed": "trending",
+      "returned": 20,
+      "usable": 20
+    },
+    {
+      "feed": "top",
+      "returned": 20,
+      "usable": 20
+    },
+    {
+      "feed": "raydium",
+      "returned": 20,
+      "usable": 20
+    },
+    {
+      "feed": "pumpswap",
+      "returned": 20,
+      "usable": 20
+    },
+    {
+      "feed": "pump-fun",
+      "returned": 20,
+      "usable": 20
+    },
+    {
+      "feed": "meteora",
+      "returned": 20,
+      "usable": 20
+    },
+    {
+      "feed": "orca",
+      "returned": 20,
+      "usable": 20
+    }
+  ],
+  "pools": [
+    {
+      "address": "DZCq9Z44VDxMg7CJbAxa2j4nL4iWnqkpPkWS1j2z11Qt",
+      "name": "PUFF / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:43Z",
+      "reserve": 1693.538117601,
+      "volume": 916.2495838212,
+      "buys": 5,
+      "sells": 9,
+      "change24": 7.476,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "3KipcRexjmEYzWJu4KPYk3GFz2eimtrnVQsDfrR3qASg",
+      "name": "POS / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:41Z",
+      "reserve": 1597.51271877509,
+      "volume": 40.1934968318,
+      "buys": 5,
+      "sells": 1,
+      "change24": -26.797,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "Ai7Aofu8q2SCuGBgSMm9RvecePxL2CaR2EaUJSZQt5fr",
+      "name": "Lone / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:40Z",
+      "reserve": 973.051944018975,
+      "volume": 77.9835557219,
+      "buys": 5,
+      "sells": 3,
+      "change24": -33.612,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "7dm38Fzu64kZ9X3xDhH9snxZs71QSan6Kcz1s7TWza8H",
+      "name": "QLa / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:36Z",
+      "reserve": 1665.9961,
+      "volume": 234.4513720784,
+      "buys": 11,
+      "sells": 7,
+      "change24": 10.423,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "2EX3iUEC2VGe3Fri7gX4rwwiR4STvsjoPFrmE8eDHMNw",
+      "name": "KEM / SOL",
+      "dex": "meteora-damm-v2",
+      "createdAt": "2026-12-04T15:19:34Z",
+      "reserve": 28202.6701,
+      "volume": 518.3287879149,
+      "buys": 5,
+      "sells": 0,
+      "change24": 0.103,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "eZzMHSCBjuvb6oSnRyJ72qoxejyApTY7sTbMKu5piyP",
+      "name": "GROKSIE / SOL",
+      "dex": "meteora-dbc",
+      "createdAt": "2026-12-04T15:19:32Z",
+      "reserve": 24891.9272,
+      "volume": 923.300721011,
+      "buys": 7,
+      "sells": 0,
+      "change24": 70.913,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "6WwMXKtusQoCSS81kFpBMNEhTMGtcJh6CwXWh45pzEEt",
+      "name": "Suzy / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:30Z",
+      "reserve": 1454.3446,
+      "volume": 32.7811943432,
+      "buys": 19,
+      "sells": 11,
+      "change24": 1.268,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "xETSvB9TBBja2aDV7ZsG72ZQC7zGvKdT9xqSizxyJcx",
+      "name": "MRV / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:29Z",
+      "reserve": 3284.6897,
+      "volume": 1604.2529295693,
+      "buys": 29,
+      "sells": 5,
+      "change24": 151.207,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "CYeEXyL8jVp8zf5NGEB3YGDA5QxANwDN6GXtCxQ1DSvR",
+      "name": "34% / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:29Z",
+      "reserve": 978.2598,
+      "volume": 224.7247432847,
+      "buys": 7,
+      "sells": 6,
+      "change24": 40.337,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "8fTxA2Tro3nAe7d4Er69yrQxPT9ELiqvmJ87Hg6tnNXG",
+      "name": "THUGDUCK / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:29Z",
+      "reserve": 1880.4293,
+      "volume": 1472.4129270573,
+      "buys": 16,
+      "sells": 8,
+      "change24": -26.947,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "GpfoESuKEjvKqxF9wvYoD5WnikuiivDTEz9N7eQ2xSoc",
+      "name": "LMAO / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:25Z",
+      "reserve": 316.743,
+      "volume": 183.5911918758,
+      "buys": 25,
+      "sells": 25,
+      "change24": -95.939,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "B4fwEyD2xrcABXK2QyRXZjMeXFXFxUwBJxhfg5sgFCcv",
+      "name": "DOGE PAID / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:21Z",
+      "reserve": 1623.0584,
+      "volume": 10.9204564943,
+      "buys": 3,
+      "sells": 4,
+      "change24": 22.932,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "B4KsQuapPF4PjhHwAwxw67faeeT4tZH155W7csSnbrQW",
+      "name": "NIO / SOL",
+      "dex": "meteora-damm-v2",
+      "createdAt": "2026-12-04T15:19:15Z",
+      "reserve": 3934.2016,
+      "volume": 124.3435192218,
+      "buys": 68,
+      "sells": 57,
+      "change24": 0.444,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "A3jj5FcKqqgVUUpNZ8jsMCpoeBrFXk8KPte87mupAQcV",
+      "name": "$LA BEAST / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:14Z",
+      "reserve": 204.8855,
+      "volume": 232.7532935492,
+      "buys": 10,
+      "sells": 18,
+      "change24": -87.308,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "BrKZXnbz2jxnEWzXNrK4aZgmKemV9vNigW2UdJN3nzKu",
+      "name": "KEM / SOL",
+      "dex": "meteora-damm-v2",
+      "createdAt": "2026-12-04T15:19:09Z",
+      "reserve": 6.47522169349141e-8,
+      "volume": 521.4757513578,
+      "buys": 8,
+      "sells": 1,
+      "change24": -0.072,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "9XuJGRiiUuZe7mqJdN3NQaTwMQbmrpbNW152YaN4CutD",
+      "name": "Pepe / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:07Z",
+      "reserve": 388.3178,
+      "volume": 520.7059855915,
+      "buys": 47,
+      "sells": 46,
+      "change24": -73.46,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "2Ah6VGBbARTtUSZx6UNpNEvmmj1f2jeRieqxyKVpJWo8",
+      "name": "dogbaton / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:07Z",
+      "reserve": 38.9546,
+      "volume": 246.7232059637,
+      "buys": 22,
+      "sells": 28,
+      "change24": -97.906,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "HNtBkniJ2ngfPPb1HpH1WoE5bjo9kuMMMocHAo6Wz1AL",
+      "name": "OLLIECAT / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:19:06Z",
+      "reserve": 1575.7872,
+      "volume": 147.0292834098,
+      "buys": 17,
+      "sells": 2,
+      "change24": 9.351,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "CbVhWhNYrPHuPoH7aG2qJFDf89RNypj99tFXo4UjjZeb",
+      "name": "QLA / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:18:58Z",
+      "reserve": 126.7308,
+      "volume": 429.3958144251,
+      "buys": 31,
+      "sells": 31,
+      "change24": -92.614,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "GSjMsbeYPzMmn44GZ6XDVp15hc6hjwnPivRBiazimJjv",
+      "name": "TAP / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T15:18:55Z",
+      "reserve": 1514.4003,
+      "volume": 1279.3090469031,
+      "buys": 8,
+      "sells": 8,
+      "change24": -10.581,
+      "source": "new",
+      "feeds": [
+        "new"
+      ]
+    },
+    {
+      "address": "JDr2NLW1FArFFxUGpz39xiz7mfWiVqZd8zgxWD4gHEry",
+      "name": "BB84 / SOL",
+      "dex": "raydium",
+      "createdAt": "2026-11-07T15:59:16Z",
+      "reserve": 39174.4443,
+      "volume": 61130.3759557702,
+      "buys": 3880,
+      "sells": 1354,
+      "change24": 28.737,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "name": "QI / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-10-09T04:48:07Z",
+      "reserve": 124459.8888,
+      "volume": 2400208.43385586,
+      "buys": 22136,
+      "sells": 18557,
+      "change24": 7.686,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "HcnmUwDt3bFLAQSyBbkaw7rN72KGH1pd6UnjxYjGiqjN",
+      "name": "QEPE / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T20:12:33Z",
+      "reserve": 59803.6822,
+      "volume": 3317397.65147424,
+      "buys": 178183,
+      "sells": 57708,
+      "change24": 157.57,
+      "source": "pumpswap",
+      "feeds": [
+        "trending",
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+      "name": "FIONA / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-11-19T20:53:29Z",
+      "reserve": 90683.4872,
+      "volume": 298231.715809605,
+      "buys": 2722,
+      "sells": 3100,
+      "change24": 65.215,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "name": "PQC / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-10-08T02:44:04Z",
+      "reserve": 63804.681,
+      "volume": 1375456.34374827,
+      "buys": 11842,
+      "sells": 9552,
+      "change24": -34.496,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "name": "Pois / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2025-09-25T05:26:21Z",
+      "reserve": 144006.5949,
+      "volume": 2657041.50679637,
+      "buys": 32488,
+      "sells": 21638,
+      "change24": 289.873,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "4TKzNPcoy1mJDvEfGEemWJDS3bffyFBps8qANxprs8bo",
+      "name": "SQI / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T17:37:11Z",
+      "reserve": 20781.3781,
+      "volume": 694308.401231711,
+      "buys": 10312,
+      "sells": 5904,
+      "change24": 284.621,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "name": "ANSEM / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-06-16T21:05:48Z",
+      "reserve": 715472.1937,
+      "volume": 1229815.58270023,
+      "buys": 3937,
+      "sells": 3930,
+      "change24": 3.104,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX",
+      "name": "ACT / SOL",
+      "dex": "raydium",
+      "createdAt": "2024-10-19T11:36:39Z",
+      "reserve": 1005490.9648,
+      "volume": 1201976.97420655,
+      "buys": 7159,
+      "sells": 7402,
+      "change24": 12.855,
+      "source": "raydium",
+      "feeds": [
+        "trending",
+        "raydium"
+      ]
+    },
+    {
+      "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "name": "STONK / SOL",
+      "dex": "meteora",
+      "createdAt": "2026-08-12T10:51:40Z",
+      "reserve": 548267.9359,
+      "volume": 2747594.54313298,
+      "buys": 18924,
+      "sells": 15304,
+      "change24": -14.69,
+      "source": "meteora",
+      "feeds": [
+        "trending",
+        "meteora"
+      ]
+    },
+    {
+      "address": "EsghL3sRhB8GjgjPV2Jv5hfmYjY5VskBR6s9Kf1pkLmR",
+      "name": "Jordglob / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T01:05:27Z",
+      "reserve": 16034.2017,
+      "volume": 3538308.4416017,
+      "buys": 65681,
+      "sells": 36448,
+      "change24": 55.993,
+      "source": "pumpswap",
+      "feeds": [
+        "trending",
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "Eq9tFRMHQ2y7pu9Cp1J8WfQMtQWxCm6KqG3E8XqHAxUg",
+      "name": "STRK / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-01-15T17:21:27Z",
+      "reserve": 103073.9448,
+      "volume": 5948543.81059532,
+      "buys": 35035,
+      "sells": 34904,
+      "change24": -10.779,
+      "source": "meteora",
+      "feeds": [
+        "trending",
+        "meteora"
+      ]
+    },
+    {
+      "address": "8P3j8nWHiiHN1dNM1fj4qEzET9WbjXDHDgN6z6qnWvEP",
+      "name": "OPCAT / WBTC",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T21:20:16Z",
+      "reserve": 30848.83,
+      "volume": 2005077.4987207,
+      "buys": 21801,
+      "sells": 18385,
+      "change24": 201.105,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "name": "ZEC / SOL",
+      "dex": "orca",
+      "createdAt": "2026-05-09T02:35:31Z",
+      "reserve": 3480162.377,
+      "volume": 23927818.0168652,
+      "buys": 31332,
+      "sells": 33242,
+      "change24": 3.981,
+      "source": "orca",
+      "feeds": [
+        "trending",
+        "orca"
+      ]
+    },
+    {
+      "address": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby",
+      "name": "Jesus / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T05:32:38Z",
+      "reserve": 43494.6813,
+      "volume": 2442724.08767783,
+      "buys": 31465,
+      "sells": 24729,
+      "change24": 1137.105,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "name": "JOB / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-10-27T19:13:28Z",
+      "reserve": 262044.5053,
+      "volume": 1552867.04972826,
+      "buys": 10413,
+      "sells": 9445,
+      "change24": 5.301,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "name": "Jellykit / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-02T07:46:35Z",
+      "reserve": 37345.6847,
+      "volume": 335779.406711955,
+      "buys": 3371,
+      "sells": 3419,
+      "change24": 5.174,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "name": "mihao / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-10-25T16:43:15Z",
+      "reserve": 225095.8187,
+      "volume": 576356.977762966,
+      "buys": 4368,
+      "sells": 2832,
+      "change24": -11.9,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "2EMkvytHzY1ixK3A2WFqzpQQjPVz9CV8EwbpixoYADiW",
+      "name": "q/acc / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T07:40:25Z",
+      "reserve": 9038.6554,
+      "volume": 557043.555149982,
+      "buys": 7359,
+      "sells": 6069,
+      "change24": -83.593,
+      "source": "trending",
+      "feeds": [
+        "trending"
+      ]
+    },
+    {
+      "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS / SOL",
+      "dex": "raydium",
+      "createdAt": "2026-05-01T00:03:14Z",
+      "reserve": 2340259.1734,
+      "volume": 1090452.71637384,
+      "buys": 3176,
+      "sells": 4052,
+      "change24": -16.761,
+      "source": "raydium",
+      "feeds": [
+        "trending",
+        "raydium"
+      ]
+    },
+    {
+      "address": "DJNtGuBGEQiUCWE8F981M2C3ZghZt2XLD8f2sQdZ6rsZ",
+      "name": "SOL / USDC",
+      "dex": "pancakeswap-v3-solana",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "reserve": 1308847.2974,
+      "volume": 22537078.1977158,
+      "buys": 151750,
+      "sells": 155037,
+      "change24": -3.735,
+      "source": "top",
+      "feeds": [
+        "top"
+      ]
+    },
+    {
+      "address": "BX46tros75c1U3yJTWMbiMA5PhxmC2W9wwycCPaJ89oR",
+      "name": "VIDA / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-02T08:17:09Z",
+      "reserve": 2122915.8496,
+      "volume": 1053768.18205924,
+      "buys": 129565,
+      "sells": 110993,
+      "change24": 27.235,
+      "source": "pumpswap",
+      "feeds": [
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "43gS1ZQJAFQYhnJcunkWrKxENaDgQYaPm1aCVTKBRC5R",
+      "name": "MARS / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T03:47:30Z",
+      "reserve": 2231.302,
+      "volume": 652200.330706728,
+      "buys": 122859,
+      "sells": 58878,
+      "change24": -99.849,
+      "source": "pumpswap",
+      "feeds": [
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "name": "SOL / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:06Z",
+      "reserve": 16836524.1307,
+      "volume": 212119080.10224,
+      "buys": 63379,
+      "sells": 87780,
+      "change24": -3.771,
+      "source": "orca",
+      "feeds": [
+        "top",
+        "orca"
+      ]
+    },
+    {
+      "address": "B5EwJVDuAauzUEEdwvbuXzbFFgEYnUqqS37TUM1c4PQA",
+      "name": "WBTC / SOL",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:02Z",
+      "reserve": 1268237.0637,
+      "volume": 10744531.4351701,
+      "buys": 77494,
+      "sells": 65981,
+      "change24": -4.686,
+      "source": "orca",
+      "feeds": [
+        "top",
+        "orca"
+      ]
+    },
+    {
+      "address": "BW6QDjTJVoAZ54niFH7Wr7fcKBWcx6VHpmESXJ8FguUp",
+      "name": "QI / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T02:33:37Z",
+      "reserve": 98919.508,
+      "volume": 2002413.18344505,
+      "buys": 91008,
+      "sells": 47718,
+      "change24": 1672.935,
+      "source": "pumpswap",
+      "feeds": [
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "3nMFwZXwY1s1M5s8vYAHqd4wGs4iSxXE4LRoUMMYqEgF",
+      "name": "SOL / USDT 0.01%",
+      "dex": "raydium-clmm",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "reserve": 529543.8449,
+      "volume": 2750930.50661858,
+      "buys": 63009,
+      "sells": 63312,
+      "change24": -3.735,
+      "source": "top",
+      "feeds": [
+        "top"
+      ]
+    },
+    {
+      "address": "83v8iPyZihDEjDdY8RdZddyZNyUtXngz69Lgo9Kt5d6d",
+      "name": "SOL / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:20Z",
+      "reserve": 26132.4822,
+      "volume": 699465.264469997,
+      "buys": 60698,
+      "sells": 54769,
+      "change24": -3.771,
+      "source": "orca",
+      "feeds": [
+        "top",
+        "orca"
+      ]
+    },
+    {
+      "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "name": "SOL / USDC",
+      "dex": "raydium-clmm",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "reserve": 5183730.4635,
+      "volume": 36411993.7581422,
+      "buys": 47960,
+      "sells": 52944,
+      "change24": -3.735,
+      "source": "top",
+      "feeds": [
+        "top"
+      ]
+    },
+    {
+      "address": "23XoPQqGw9WMsLoqTu8HMzJLD6RnXsufbKyWPLJywsCT",
+      "name": "USDT / USDC",
+      "dex": "byreal",
+      "createdAt": "2026-05-01T00:02:19Z",
+      "reserve": 1078177.3202,
+      "volume": 12378724.236646,
+      "buys": 46050,
+      "sells": 49796,
+      "change24": -0.014,
+      "source": "top",
+      "feeds": [
+        "top"
+      ]
+    },
+    {
+      "address": "GhDZwoGGFveRbwbJtAWBNj3n4bPtXi3gAFyUqz5bx3Uc",
+      "name": "VIDA / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T00:30:05Z",
+      "reserve": 1667033.3165,
+      "volume": 1664161.89827823,
+      "buys": 66898,
+      "sells": 25567,
+      "change24": 71.286,
+      "source": "pumpswap",
+      "feeds": [
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+      "name": "FUNNY / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-01T14:40:19Z",
+      "reserve": 30021.1624,
+      "volume": 68714.6822709074,
+      "buys": 47265,
+      "sells": 44772,
+      "change24": -38.368,
+      "source": "pumpswap",
+      "feeds": [
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "HxA6SKW5qA4o12fjVgTpXdq2YnZ5Zv1s7SB4FFomsyLM",
+      "name": "cbBTC / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:05Z",
+      "reserve": 3072703.5406,
+      "volume": 34928961.464157,
+      "buys": 43796,
+      "sells": 46654,
+      "change24": -5.117,
+      "source": "orca",
+      "feeds": [
+        "top",
+        "orca"
+      ]
+    },
+    {
+      "address": "97U63t3nNboovws4FXwFxLwJzgJPrjHntQUppqR1mEFD",
+      "name": "STRK / USDC",
+      "dex": "raydium-clmm",
+      "createdAt": "2026-10-09T08:58:08Z",
+      "reserve": 29357.8856,
+      "volume": 1611156.02080208,
+      "buys": 45527,
+      "sells": 45160,
+      "change24": -10.831,
+      "source": "top",
+      "feeds": [
+        "top"
+      ]
+    },
+    {
+      "address": "BJ95wP5e4RmLJVcGd1KCG2L8k4tsSCQuik9DhBTGaGwv",
+      "name": "ABR / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-01T02:31:01Z",
+      "reserve": 116486.5547,
+      "volume": 12195.6262713359,
+      "buys": 85100,
+      "sells": 10,
+      "change24": 43.372,
+      "source": "pumpswap",
+      "feeds": [
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "8sLbNZoA1cfnvMJLPfp98ZLAnFSYCFApfJKMbiXNLwxj",
+      "name": "SOL / USDC 0.01%",
+      "dex": "raydium-clmm",
+      "createdAt": "2026-05-01T00:00:02Z",
+      "reserve": 296596.1136,
+      "volume": 186569.355110078,
+      "buys": 44115,
+      "sells": 38679,
+      "change24": -3.735,
+      "source": "top",
+      "feeds": [
+        "top"
+      ]
+    },
+    {
+      "address": "FmqxfJ7kW6qUmyAj5JL6C9VgRBJhrnVvWfRS3q41wWDH",
+      "name": "GOTF / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-02T15:16:56Z",
+      "reserve": 777896.8242,
+      "volume": 216225.543478058,
+      "buys": 63539,
+      "sells": 17479,
+      "change24": 44.396,
+      "source": "pumpswap",
+      "feeds": [
+        "top",
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "CYbD9RaToYMtWKA7QZyoLahnHdWq553Vm62Lh6qWtuxq",
+      "name": "SOL / USDC",
+      "dex": "raydium-clmm",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "reserve": 248589.6941,
+      "volume": 2378579.15378357,
+      "buys": 39682,
+      "sells": 40356,
+      "change24": -3.736,
+      "source": "top",
+      "feeds": [
+        "top"
+      ]
+    },
+    {
+      "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+      "name": "SOL / USDC",
+      "dex": "raydium",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "reserve": 9937687.1221,
+      "volume": 3799397.79650876,
+      "buys": 20279,
+      "sells": 21889,
+      "change24": -3.795,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "AFG4tFCp7PFSA7wqoXedrL76GvrR1KSwR7fhVfVp1xEw",
+      "name": "loulou / SOL",
+      "dex": "raydium",
+      "createdAt": "2024-09-28T12:54:21Z",
+      "reserve": 78865.5406,
+      "volume": 1964.6485331008,
+      "buys": 6240,
+      "sells": 27024,
+      "change24": -4.901,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "9uH78g5Wfz3TvQQnBHjcJ5nn4SMoCoR18gVPdCVeCn5T",
+      "name": "STONK / PQS",
+      "dex": "raydium",
+      "createdAt": "2026-12-03T18:17:19Z",
+      "reserve": 4705.2045,
+      "volume": 663416.189236045,
+      "buys": 7823,
+      "sells": 10957,
+      "change24": -7.21,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "58fzJMbX5PatnfJPqWWsqkVFPRKptkbb5r2vCw4Qq3z9",
+      "name": "VINE / SOL",
+      "dex": "raydium",
+      "createdAt": "2026-05-01T00:01:51Z",
+      "reserve": 1291144.2515,
+      "volume": 1026293.96556129,
+      "buys": 5467,
+      "sells": 6091,
+      "change24": 6.049,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "6EVZQT1WtbcQ742gNZJuNMuvJbw5ypchXqFTwewWrQ61",
+      "name": "ZCAT / ZEC",
+      "dex": "raydium",
+      "createdAt": "2026-12-03T15:40:45Z",
+      "reserve": 6742.7696,
+      "volume": 372015.753439195,
+      "buys": 6314,
+      "sells": 4480,
+      "change24": -70.015,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "3L2AUWc7d8pxWULDwwmadJrkVhjwr1sXMXNyg3CDJ3Ev",
+      "name": "LMEOW / WETH",
+      "dex": "raydium",
+      "createdAt": "2026-09-06T10:28:07Z",
+      "reserve": 34502.8117,
+      "volume": 548643.28919923,
+      "buys": 6032,
+      "sells": 4702,
+      "change24": -33.637,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "name": "Warren / BRK.Bx",
+      "dex": "raydium",
+      "createdAt": "2026-12-01T23:17:45Z",
+      "reserve": 75128.0493,
+      "volume": 420125.153140253,
+      "buys": 4863,
+      "sells": 4598,
+      "change24": 23.482,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "FLbEphnR1BRsitfQFzEBXN4RgVv1HdGKy9uZ1HUvPeF7",
+      "name": "QUANTUM / STRK",
+      "dex": "raydium",
+      "createdAt": "2026-12-03T17:21:37Z",
+      "reserve": 3320.3583,
+      "volume": 351876.22815621,
+      "buys": 5072,
+      "sells": 4014,
+      "change24": -93.03,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "FyDF3vKQFbcvNTsBi7L7LremrFPmXKbQqgAgnPg1hXXd",
+      "name": "ALCH / SOL",
+      "dex": "raydium",
+      "createdAt": "2026-05-01T00:00:04Z",
+      "reserve": 1836557.4081,
+      "volume": 718557.320148203,
+      "buys": 4207,
+      "sells": 4250,
+      "change24": 0.698,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt",
+      "name": "BOME / SOL",
+      "dex": "raydium",
+      "createdAt": "2026-05-01T00:03:46Z",
+      "reserve": 9144102.668,
+      "volume": 909301.247892667,
+      "buys": 3263,
+      "sells": 5181,
+      "change24": -8.033,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "7XawhbbxtsRcQA8KTkHT9f9nc6d69UwqCDh6U5EEbEmX",
+      "name": "SOL / USDT",
+      "dex": "raydium",
+      "createdAt": "2026-05-01T00:00:06Z",
+      "reserve": 873406.4478,
+      "volume": 409187.896313435,
+      "buys": 3610,
+      "sells": 4505,
+      "change24": -3.709,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "GnwbJL2GpiBjCsLxAurhgYZth5NCyQRKfHFGAWh2o66e",
+      "name": "BTC / SOL",
+      "dex": "raydium",
+      "createdAt": "2026-12-03T20:38:16Z",
+      "reserve": 4774.2493,
+      "volume": 276917.803291203,
+      "buys": 4402,
+      "sells": 3550,
+      "change24": -83.695,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "6UmmUiYoBjSrhakAobJw8BvkmJtDVxaeBtbt7rxWo1mg",
+      "name": "RAY / USDC",
+      "dex": "raydium",
+      "createdAt": "2026-05-01T00:00:01Z",
+      "reserve": 5423132.396,
+      "volume": 1259990.92560937,
+      "buys": 3512,
+      "sells": 4290,
+      "change24": -6.019,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "6pUDJ6q91B2qrNTDzppvpiJ3oHWLewMWBrmmuCokq2Q4",
+      "name": "NVDA / SC",
+      "dex": "raydium",
+      "createdAt": "2026-12-03T22:49:31Z",
+      "reserve": 7928.1905,
+      "volume": 331492.043631876,
+      "buys": 3547,
+      "sells": 4059,
+      "change24": -8.447,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "DE3C7oCBQHU8pTuiC7Rjzd2hsdcSUayma5DXapbyHPEp",
+      "name": "AEQUOR / SOL",
+      "dex": "raydium",
+      "createdAt": "2026-12-04T13:35:58Z",
+      "reserve": 9057.679,
+      "volume": 247369.420467799,
+      "buys": 4442,
+      "sells": 3131,
+      "change24": -30.046,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "AEZjoUACNSpmYHHRNbfknjL8oiBDw6GhtrMm7tZgBfca",
+      "name": "IDLE / SOL",
+      "dex": "raydium",
+      "createdAt": "2025-07-31T11:49:55Z",
+      "reserve": 237158.3637,
+      "volume": 78903.9595437126,
+      "buys": 3539,
+      "sells": 3330,
+      "change24": -4.376,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "6brAAmd965v3amhS6nFX2Fr6ytQC2dPY7M8XkxYRrsNn",
+      "name": "STRK / SWOLF",
+      "dex": "raydium",
+      "createdAt": "2026-10-09T09:03:27Z",
+      "reserve": 23908.958,
+      "volume": 480507.830964183,
+      "buys": 2946,
+      "sells": 3904,
+      "change24": -10.108,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "7mh7CCVjNziQcNW1zsZKcc4dX6LwC6YbDV8nibzN6LE9",
+      "name": "WARNMEMO / USDC",
+      "dex": "raydium",
+      "createdAt": "2026-12-04T07:54:49Z",
+      "reserve": 10.1583,
+      "volume": 49153.7397822867,
+      "buys": 3507,
+      "sells": 3266,
+      "change24": 15253.669,
+      "source": "raydium",
+      "feeds": [
+        "raydium"
+      ]
+    },
+    {
+      "address": "CE61pBLfoeT5i2Kv498MHzhEPGwFNQ11ip3Zkkdx6Nfp",
+      "name": "ACR / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T22:51:36Z",
+      "reserve": 4487409.4434,
+      "volume": 2445302.63485171,
+      "buys": 41175,
+      "sells": 37736,
+      "change24": 15230546.647,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "Dy6RpbqQP2KPx4TNAv8mSFsFNToCXpdfuikgu81FYAe3",
+      "name": "FIGHT / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T06:20:34Z",
+      "reserve": 1278.759,
+      "volume": 92454.4493174739,
+      "buys": 38044,
+      "sells": 40181,
+      "change24": -95.583,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "C7UaS1vn83vEr3wwXJbJzS72PQxYmjEHLfbs1RVtMWUz",
+      "name": "Emmy / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T03:46:29Z",
+      "reserve": 1577.7131,
+      "volume": 2001887.05569578,
+      "buys": 44631,
+      "sells": 28480,
+      "change24": -99.604,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "B9zHtC79nwuXLr72Mhhax1Qi3pGZKb24gSbSBBhgTwjQ",
+      "name": "HEHE / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T06:33:03Z",
+      "reserve": 1288.5027,
+      "volume": 84290.3246472529,
+      "buys": 34380,
+      "sells": 34976,
+      "change24": -95.704,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "HSUqxRsB19sTcNjxJG8oVTqoEuaz66jtsCxhJoNQGLLK",
+      "name": "Rockstar / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T06:32:24Z",
+      "reserve": 1299.9835,
+      "volume": 100377.250814715,
+      "buys": 35053,
+      "sells": 32649,
+      "change24": -95.437,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "5g4VqvwQkthhaqKLZeL7JzUkvxSKRXoVncozyB1c9797",
+      "name": "SNOWFALL / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-02T20:35:50Z",
+      "reserve": 9312.7789,
+      "volume": 48236.1055866647,
+      "buys": 32911,
+      "sells": 32460,
+      "change24": 299.579,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "C93uWhrbhG1N1RiFnBbjpaN4PjpyDVmWZLQVNZFrARWW",
+      "name": "SpaceX / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T12:17:25Z",
+      "reserve": 1328.6199,
+      "volume": 145122.787874426,
+      "buys": 30315,
+      "sells": 32030,
+      "change24": -95.702,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "2dXEYmGyvZ2ydU7ScKKHvnxo8GG6HtNhnS8RvVqmeu7N",
+      "name": "PQC Panic / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-03T18:09:28Z",
+      "reserve": 0.00000192494433724033,
+      "volume": 23515019.2894692,
+      "buys": 43524,
+      "sells": 17929,
+      "change24": 1303.095,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "3Bs72dNru5wwhtxsc3ES1wWu8wY1ira3CcNfQ7hm5Rfq",
+      "name": "MRV / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T13:33:35Z",
+      "reserve": 1308.1818,
+      "volume": 68874.4626628547,
+      "buys": 29398,
+      "sells": 31576,
+      "change24": -95.64,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "CjxnpCEZLxhKebremmtjwBhq2cLbZVZs4ePD4DUE3ENM",
+      "name": "BUFFETT / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-12-04T05:12:09Z",
+      "reserve": 1294.1236,
+      "volume": 128641.15581516,
+      "buys": 28995,
+      "sells": 30913,
+      "change24": -95.637,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "4xhLMdWLPbwpjRhrCxz2XhjGzWMTFtqNzQNLPKYVRahX",
+      "name": "Chadmas / SOL",
+      "dex": "pumpswap",
+      "createdAt": "2026-11-30T06:34:25Z",
+      "reserve": 32046.2681,
+      "volume": 43456.8543562045,
+      "buys": 38174,
+      "sells": 21563,
+      "change24": -2.774,
+      "source": "pumpswap",
+      "feeds": [
+        "pumpswap"
+      ]
+    },
+    {
+      "address": "FZ669zZq1HYf6Rn1GhMHca1AMWNksMbdvqCpE8b7qFYK",
+      "name": "CI / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T02:13:37Z",
+      "reserve": 0,
+      "volume": 43534.7146636893,
+      "buys": 3271,
+      "sells": 24490,
+      "change24": 435.055,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "62xgfG3AWwkZLtp85ts2hc6nwWE1TG3MoQxkCLsvoHRY",
+      "name": "WIFSANTA / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T20:25:02Z",
+      "reserve": 3470.8811,
+      "volume": 72204.4546183304,
+      "buys": 1345,
+      "sells": 18437,
+      "change24": 220.21,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "GaSm47pBfZnfc7q1qGcWRvKULwAZNGKp4fKKdh61x1Ma",
+      "name": "SXM / SPCX",
+      "dex": "pump-fun",
+      "createdAt": "2026-11-30T06:21:03Z",
+      "reserve": 0,
+      "volume": 20472.0128885657,
+      "buys": 512,
+      "sells": 15817,
+      "change24": 54.087,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "H7hujhe5U5WTp7JGTtQJdhD9TuhW46h8cAMuU8aiFPmw",
+      "name": "IGNORE / NVDAx",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T19:08:00Z",
+      "reserve": 5239.8835,
+      "volume": 247583.077526029,
+      "buys": 4110,
+      "sells": 3482,
+      "change24": 100.252,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "6nhBWSc6VgojM2sShNYw2NcYtB9qVkgsJ5mwXxNX5tjs",
+      "name": "Lucy / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T20:35:49Z",
+      "reserve": 0,
+      "volume": 166792.262259918,
+      "buys": 3756,
+      "sells": 2522,
+      "change24": 543.549,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "6r37hH9FW5YPAyczfMysDPMoQbnfNBKttfryycgxeKm6",
+      "name": "s/acc / SPCX",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T23:01:09Z",
+      "reserve": 5084.9114,
+      "volume": 216595.561837547,
+      "buys": 3425,
+      "sells": 2162,
+      "change24": 32.676,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "8rv5cqSnjLrQ4BbCK6GnRGuAXq9mN3HwrWTu2HSrYoow",
+      "name": "QTC / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T03:36:46Z",
+      "reserve": 0,
+      "volume": 122822.107401638,
+      "buys": 3955,
+      "sells": 1572,
+      "change24": 1287.104,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "aVa45kXKRnY49fbfxoVqRimqeyQPEUTpmp8fVAEWwue",
+      "name": "2FA / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T19:48:26Z",
+      "reserve": 0,
+      "volume": 140676.440313408,
+      "buys": 3420,
+      "sells": 2103,
+      "change24": 587.435,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "EGGLTxZzhmHrY1HqoCEH2yMXqKhGx6xubZT9amVcNvkq",
+      "name": "Jordglob / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T00:50:57Z",
+      "reserve": 0,
+      "volume": 194160.089288993,
+      "buys": 3060,
+      "sells": 2135,
+      "change24": 1093.796,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "CjuCHka2DLAmXtPm9USt9GmYiH6gsk9iZJkW2dNhkb6k",
+      "name": "SANTAGUY / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T05:14:56Z",
+      "reserve": 0,
+      "volume": 50923.2874734219,
+      "buys": 1264,
+      "sells": 3910,
+      "change24": 1358.278,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "9WRjoWB8YAtkLBX9PesYXM9zZoaWN1FBA8ogd27zTgZ6",
+      "name": "JORDGLOB / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T09:44:52Z",
+      "reserve": 2076.8309,
+      "volume": 167590.597620142,
+      "buys": 2744,
+      "sells": 2238,
+      "change24": 24.796,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "F1Pfp5LcYYhL425KCz7RjzdTjfcEnbU1UZeNAcThKTCU",
+      "name": "ELON / WBTC",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T22:02:49Z",
+      "reserve": 0,
+      "volume": 199092.146548156,
+      "buys": 2850,
+      "sells": 2119,
+      "change24": 1007.231,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "Am5nXxc2UeqzdSP6SVeh2KHADjZFoJQuoewPMHjRSYDs",
+      "name": "KROG / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T00:09:59Z",
+      "reserve": 0,
+      "volume": 110204.453686202,
+      "buys": 3360,
+      "sells": 1562,
+      "change24": 201.017,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "29zMmSfoRDnWLvE9dZE6tG7EeFCSvB86ovMyvC7GNaJT",
+      "name": "ZP / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T00:14:40Z",
+      "reserve": 0,
+      "volume": 135426.821922057,
+      "buys": 2885,
+      "sells": 2033,
+      "change24": 886.48,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "BD414P3Htfik2p43iaZP242oxq8zCKHeKJgGtrtgFtJo",
+      "name": "BTC / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T20:26:21Z",
+      "reserve": 0,
+      "volume": 140654.165884006,
+      "buys": 2779,
+      "sells": 1927,
+      "change24": 199.653,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "7v8FJL1aGhJVgJHjpYxCRWQCh3ksmMVEmxr2vwXkH1im",
+      "name": "monke / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T01:55:37Z",
+      "reserve": 0,
+      "volume": 131494.343211807,
+      "buys": 2575,
+      "sells": 1994,
+      "change24": 554.914,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "HqyTF5dqV5GgAnyfajAYJ7CRNJD65rKxVPNSr6FdekSQ",
+      "name": "MIC / TSLAx",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T22:32:19Z",
+      "reserve": 2678.3207,
+      "volume": 159004.532248684,
+      "buys": 2301,
+      "sells": 2104,
+      "change24": -11.839,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "k6DmHww7QYwa33UhFQeVs1PBgg8p2RyATnmAmZXvMnG",
+      "name": "SAFU / SOL",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T00:40:49Z",
+      "reserve": 3130.4984,
+      "volume": 152500.984954646,
+      "buys": 2616,
+      "sells": 1787,
+      "change24": 36.011,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "ConmwaSwmbmp36B67HKcC5RAAJ9Mw4v1y7gt2TKLRd82",
+      "name": "BOB / IBM",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-04T02:47:41Z",
+      "reserve": 0,
+      "volume": 160682.446359228,
+      "buys": 2614,
+      "sells": 1784,
+      "change24": 1053.617,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "HdtFoN5LGAMnJXXYcDU4gzmJK2xzWoCQ3nAAz4QMfoKM",
+      "name": "qDog / PUMP",
+      "dex": "pump-fun",
+      "createdAt": "2026-12-03T17:00:24Z",
+      "reserve": 2372.8251,
+      "volume": 157609.570099345,
+      "buys": 2442,
+      "sells": 1944,
+      "change24": -47.144,
+      "source": "pump-fun",
+      "feeds": [
+        "pump-fun"
+      ]
+    },
+    {
+      "address": "FJs4LN9SpSUW5gdePMbBitncsLfh7ZvE7r4XaVUQ7LXt",
+      "name": "ANT / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-11-19T19:25:09Z",
+      "reserve": 600203.6323,
+      "volume": 30344278.4176491,
+      "buys": 37794,
+      "sells": 39444,
+      "change24": -2.993,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "HTvjzsfX3yU6BUodCjZ5vZkUrAxMDTrBs3CJaq43ashR",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "reserve": 139857.0182,
+      "volume": 2261690.54729628,
+      "buys": 31786,
+      "sells": 35730,
+      "change24": -3.406,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "Hz1EtXTGaFEtAWRgRNpDMFV6vnSZtQUY9UqmdM6vfKSS",
+      "name": "cbBTC / SOL",
+      "dex": "meteora",
+      "createdAt": "2025-06-06T11:25:30Z",
+      "reserve": 85183.8947,
+      "volume": 1693970.23822503,
+      "buys": 19019,
+      "sells": 17590,
+      "change24": -4.343,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "H73R1rq7zb5zsihFfX8BntMdLbFKQL8PPPgSWwdyyJj4",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-05-14T15:15:42Z",
+      "reserve": 5470.3582,
+      "volume": 1657890.80567094,
+      "buys": 15316,
+      "sells": 17780,
+      "change24": -5.35,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-05-01T00:00:06Z",
+      "reserve": 2397213.5827,
+      "volume": 30804678.1680531,
+      "buys": 14357,
+      "sells": 16497,
+      "change24": -3.255,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "B9tz2whM54h5V4crRNRwEopJnmSHC5X1rirpVXdShcJT",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-11-29T21:44:13Z",
+      "reserve": 1279.9574,
+      "volume": 476950.001621468,
+      "buys": 13426,
+      "sells": 15712,
+      "change24": -3.196,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "4kdxjt8pKEW4qV4ji4HANixwswDJw3Egn8L4x2BEWQqT",
+      "name": "WBTC / SOL",
+      "dex": "meteora",
+      "createdAt": "2026-05-01T00:02:37Z",
+      "reserve": 85088.6718,
+      "volume": 957576.524407673,
+      "buys": 14192,
+      "sells": 12573,
+      "change24": -4.245,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "AqqQuXtFzNHrJ8vWfemRipANptDvviB42C3gf3nR3z9J",
+      "name": "STRK / SOL",
+      "dex": "meteora",
+      "createdAt": "2026-01-15T10:47:57Z",
+      "reserve": 38024.1405,
+      "volume": 1790505.55502288,
+      "buys": 12887,
+      "sells": 13026,
+      "change24": -10.163,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8",
+      "name": "HYPE / SOL",
+      "dex": "meteora",
+      "createdAt": "2026-05-01T00:00:02Z",
+      "reserve": 681701.5692,
+      "volume": 14147870.1292577,
+      "buys": 13682,
+      "sells": 11778,
+      "change24": -3.958,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "95zXFK4ZpEuZzkn9tVkyHqwQBs9Vi5mfW1678BekJLgZ",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-12-01T19:56:23Z",
+      "reserve": 316.601,
+      "volume": 82776.5175340499,
+      "buys": 12860,
+      "sells": 12379,
+      "change24": -3.392,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "5NQTw1WqVEt6wP1LmohsrYDyJp2NDipdv6eULVNByXMb",
+      "name": "WBTC / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-05-01T00:01:15Z",
+      "reserve": 84473.5144,
+      "volume": 156330.777988385,
+      "buys": 10039,
+      "sells": 13351,
+      "change24": -4.346,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "7ubS3GccjhQY99AYNKXjNJqnXjaokEdfdV915xnCb96r",
+      "name": "cbBTC / USDC",
+      "dex": "meteora",
+      "createdAt": "2024-11-07T22:38:00Z",
+      "reserve": 1075378.5297,
+      "volume": 18609537.26898,
+      "buys": 11112,
+      "sells": 11749,
+      "change24": -4.725,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "GeUkx21Vc6yg63YZ1BdXY95ZATm9LeBYCgSN1uJ3o18S",
+      "name": "MUSK / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-05-01T00:00:01Z",
+      "reserve": 104512.2931,
+      "volume": 1548709.95641201,
+      "buys": 11150,
+      "sells": 10814,
+      "change24": 0.01,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "3msVd34R5KxonDzyNSV5nT19UtUeJ2RF1NaQhvVPNLxL",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-09-25T11:07:12Z",
+      "reserve": 10639.6301,
+      "volume": 54394.2331312027,
+      "buys": 9481,
+      "sells": 9013,
+      "change24": -3.405,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "HDhWhQCBrSh9xNWmNtsTi86eWj3yCoEiaRodjgNydo1b",
+      "name": "cbBTC / SOL",
+      "dex": "meteora",
+      "createdAt": "2026-01-30T09:02:05Z",
+      "reserve": 96427.4227,
+      "volume": 2982669.17424742,
+      "buys": 9326,
+      "sells": 7597,
+      "change24": -4.267,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "5zUTzHRdTtMe2rqTka2bbjYA7y7RMa4aC81azQ3Cmswu",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-12-02T01:05:18Z",
+      "reserve": 226.2791,
+      "volume": 809782.153155225,
+      "buys": 6994,
+      "sells": 9356,
+      "change24": -3.458,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "DJZdzCVESVckVbRFw6GZxP6bNYEVRMLZryj3AWP5ai9g",
+      "name": "SOL / USDC",
+      "dex": "meteora",
+      "createdAt": "2026-12-03T18:07:23Z",
+      "reserve": 1430.8531,
+      "volume": 617661.504473801,
+      "buys": 6448,
+      "sells": 9436,
+      "change24": -4.774,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "7qqxVznunrtJKv4E9qvjJGnaLx4XbuNqKAY6WxwL9J8P",
+      "name": "NVDAx / SOL",
+      "dex": "meteora",
+      "createdAt": "2026-11-20T19:36:33Z",
+      "reserve": 30189.1953,
+      "volume": 971119.785465744,
+      "buys": 7727,
+      "sells": 7965,
+      "change24": -6.783,
+      "source": "meteora",
+      "feeds": [
+        "meteora"
+      ]
+    },
+    {
+      "address": "GTHKH8s82ZR8GTSFZ1dUu6wfdxhy59wpMShxzG5zjiPm",
+      "name": "ZEC / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:05:06Z",
+      "reserve": 3145539.7612,
+      "volume": 27482370.3812192,
+      "buys": 32665,
+      "sells": 34426,
+      "change24": 3.865,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "4v8ufj8Hj7UvFgtofQJAtzUud5xomwZfEqfCTHZ4wM72",
+      "name": "cbBTC / WBTC",
+      "dex": "orca",
+      "createdAt": "2024-11-08T00:15:01Z",
+      "reserve": 1024164.1542,
+      "volume": 11412124.4986425,
+      "buys": 28145,
+      "sells": 33673,
+      "change24": -5.124,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "FpCMFDFGYotvufJ7HrFHsWEiiQCGbkLCtwHiDnh7o28Q",
+      "name": "SOL / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:00Z",
+      "reserve": 111396.2539,
+      "volume": 693206.170252272,
+      "buys": 29962,
+      "sells": 29595,
+      "change24": -3.771,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "name": "STONK / USDC",
+      "dex": "orca",
+      "createdAt": "2026-10-04T05:57:40Z",
+      "reserve": 64382.7589,
+      "volume": 1606357.79262545,
+      "buys": 28367,
+      "sells": 26405,
+      "change24": -15.9,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "58iQRQbAKgPU2ADzRLS4QJxBS2RsdUTEd567dPpMcLHe",
+      "name": "SPCX / SOL",
+      "dex": "orca",
+      "createdAt": "2026-10-08T14:31:50Z",
+      "reserve": 130543.9003,
+      "volume": 3008168.72816811,
+      "buys": 23182,
+      "sells": 21137,
+      "change24": -5.717,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb",
+      "name": "JLP / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:08Z",
+      "reserve": 429175.1788,
+      "volume": 3432167.36816193,
+      "buys": 19815,
+      "sells": 21828,
+      "change24": -2.525,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "FwewVm8u6tFPGewAyHmWAqad9hmF7mvqxK4mJ7iNqqGC",
+      "name": "USDT / SOL",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:06Z",
+      "reserve": 311774.2054,
+      "volume": 179316.971063569,
+      "buys": 20825,
+      "sells": 20383,
+      "change24": -0.057,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "name": "WETH / SOL",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:04Z",
+      "reserve": 3707155.0173,
+      "volume": 23830790.639249,
+      "buys": 21215,
+      "sells": 19328,
+      "change24": -2.539,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "5KqohoeGjTjyHAFJJywK4J7fkFuK82PfMyuseGgLKZu2",
+      "name": "USDG / SOL",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:06Z",
+      "reserve": 3268042.6087,
+      "volume": 4916260.91987023,
+      "buys": 18481,
+      "sells": 18720,
+      "change24": -0.299,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "3ndjN1nJVUKGrJBc1hhVpER6kWTZKHdyDrPyCJyX3CXK",
+      "name": "KMNO / USDC",
+      "dex": "orca",
+      "createdAt": "2024-10-10T09:20:00Z",
+      "reserve": 1310775.0925,
+      "volume": 3198219.2172077,
+      "buys": 17917,
+      "sells": 18245,
+      "change24": -5.896,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "6R4r93V5fcMzc13CL2enEepDSYcr4Qx3ptZBDwudTXCo",
+      "name": "NVDAx / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:01:26Z",
+      "reserve": 238729.1497,
+      "volume": 1046537.82586405,
+      "buys": 15849,
+      "sells": 16175,
+      "change24": -7.162,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "4FXYufEqW2iFMLdfq5Z6PyvKHXrXT5nsNfWN92hTAbuw",
+      "name": "CASH / SOL",
+      "dex": "orca",
+      "createdAt": "2026-08-06T14:47:49Z",
+      "reserve": 28137.97,
+      "volume": 570553.070492862,
+      "buys": 15026,
+      "sells": 12350,
+      "change24": -0.217,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "4XhCWxdmoRrUX4Kde4RQ2bmWWgNLur5DQJn9Jzt8pN3e",
+      "name": "SPCX / USDC",
+      "dex": "orca",
+      "createdAt": "2026-10-08T07:40:28Z",
+      "reserve": 20470.2032,
+      "volume": 512811.063407514,
+      "buys": 13266,
+      "sells": 13161,
+      "change24": -5.889,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "9p7abUFv31ycgu9kckvnoqMMvBy67dqTDM2m6HP9xokN",
+      "name": "TSLAx / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:01:47Z",
+      "reserve": 74235.6881,
+      "volume": 1080361.77631158,
+      "buys": 13000,
+      "sells": 13179,
+      "change24": -3.64,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    },
+    {
+      "address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+      "name": "JUP / USDC",
+      "dex": "orca",
+      "createdAt": "2026-05-01T00:00:03Z",
+      "reserve": 49820.9099,
+      "volume": 344939.846870073,
+      "buys": 11795,
+      "sells": 13657,
+      "change24": 0.162,
+      "source": "orca",
+      "feeds": [
+        "orca"
+      ]
+    }
+  ],
+  "panel": [
+    {
+      "address": "FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1",
+      "dex": "pump-fun",
+      "name": "trench / SOL",
+      "createdAt": "2026-12-04T15:00:04Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1459.8763
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 1767.0913
+        }
+      ]
+    },
+    {
+      "address": "C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC",
+      "dex": "pump-fun",
+      "name": "beer / SOL",
+      "createdAt": "2026-12-04T15:00:02Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 793.1652
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 80.0882
+        }
+      ]
+    },
+    {
+      "address": "BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86",
+      "dex": "pump-fun",
+      "name": "SLOW / NVDAx",
+      "createdAt": "2026-12-04T15:00:00Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 2273.9218
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 2279.0991
+        }
+      ]
+    },
+    {
+      "address": "FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv",
+      "dex": "pump-fun",
+      "name": "Pepe / SOL",
+      "createdAt": "2026-12-04T14:59:58Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 791.5521
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 688.4347
+        }
+      ]
+    },
+    {
+      "address": "HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou",
+      "dex": "pump-fun",
+      "name": "ELIZABETH / SOL",
+      "createdAt": "2026-12-04T14:59:57Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1215.0854
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 594.4581
+        }
+      ]
+    },
+    {
+      "address": "Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV",
+      "dex": "pump-fun",
+      "name": "TRUST / SOL",
+      "createdAt": "2026-12-04T14:59:57Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 491.5124
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 113.2301
+        }
+      ]
+    },
+    {
+      "address": "6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK",
+      "dex": "pump-fun",
+      "name": "CONDITIONS / SOL",
+      "createdAt": "2026-12-04T14:59:57Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 2590.7797
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 1507.8516
+        }
+      ]
+    },
+    {
+      "address": "2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr",
+      "dex": "pump-fun",
+      "name": "kippah / PUMP",
+      "createdAt": "2026-12-04T14:59:52Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 5094.7408
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 2384.0113
+        }
+      ]
+    },
+    {
+      "address": "7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG",
+      "dex": "pump-fun",
+      "name": "wApe / SOL",
+      "createdAt": "2026-12-04T14:59:51Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1217.9553
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 33.4332
+        }
+      ]
+    },
+    {
+      "address": "CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F",
+      "dex": "pump-fun",
+      "name": "PP / PEPE",
+      "createdAt": "2026-12-04T14:59:49Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 2394.0406
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 2413.576
+        }
+      ]
+    },
+    {
+      "address": "BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw",
+      "dex": "pump-fun",
+      "name": "SIOP / Pois",
+      "createdAt": "2026-12-04T14:59:47Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1345.874
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 1344.4717
+        }
+      ]
+    },
+    {
+      "address": "C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi",
+      "dex": "pump-fun",
+      "name": "song / SOL",
+      "createdAt": "2026-12-04T14:59:46Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 417.9942
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 401.2175
+        }
+      ]
+    },
+    {
+      "address": "HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd",
+      "dex": "pump-fun",
+      "name": "HUMANOID / SOL",
+      "createdAt": "2026-12-04T14:59:45Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1516.2138
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 1517.9748
+        }
+      ]
+    },
+    {
+      "address": "2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1",
+      "dex": "pump-fun",
+      "name": "PROMISED / SOL",
+      "createdAt": "2026-12-04T14:59:41Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1497.0047
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 1439.8397
+        }
+      ]
+    },
+    {
+      "address": "7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk",
+      "dex": "pump-fun",
+      "name": "$NOFENT / SOL",
+      "createdAt": "2026-12-04T14:59:41Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1466.096
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 3.2595
+        }
+      ]
+    },
+    {
+      "address": "BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn",
+      "dex": "pump-fun",
+      "name": "FOMOCAT / SOL",
+      "createdAt": "2026-12-04T14:59:39Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 580.0674
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 579.463
+        }
+      ]
+    },
+    {
+      "address": "8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW",
+      "dex": "pump-fun",
+      "name": "kippah / SOL",
+      "createdAt": "2026-12-04T14:59:39Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1640.9448
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 1442.8044
+        }
+      ]
+    },
+    {
+      "address": "D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd",
+      "dex": "pumpswap",
+      "name": "SATOSHI / SOL",
+      "createdAt": "2026-12-04T14:59:39Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 13316.9321
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 0.0129
+        }
+      ]
+    },
+    {
+      "address": "4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU",
+      "dex": "pump-fun",
+      "name": "OSIOF / SOL",
+      "createdAt": "2026-12-04T14:59:38Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 125.6056
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 125.4747
+        }
+      ]
+    },
+    {
+      "address": "Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+      "dex": "pump-fun",
+      "name": "$MFRG / SOL",
+      "createdAt": "2026-12-04T14:59:38Z",
+      "observations": [
+        {
+          "at": "2026-12-04T15:00:53.064Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/new_pools",
+          "reserve": 1978.56
+        },
+        {
+          "at": "2026-12-04T15:23:29.474Z",
+          "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/multi/FGf4FPTCjnHoxeZmf4bZadQLsNkRKpdPpKX9cazxA7J1,C8sqPRSWYMXg2Tjcy1Ub3JfdokfBNsQWAkbFZp5FE5KC,BQvytXMDVgwQ5W6kB3r3AGFLJhhtMXjQ83zxaJNRsJ86,FQk2p6hB35B7zeZEQBtPe1smMmT4XaTCp7426yvb2SVv,HZZTvqfyp2dsZZZwpNyS3EyuaHtuxZCAvoFAJe1FoYou,Du6zkw1vJMktbjGeH7LarmrXw5u1m8KofREzK9eiRhfV,6row2LBgprhoZjFtpMeWRNb8NyYS6Suozm4FV19m6NgK,2wN3wyZT9H45QWdTnaX1dGuCDHXyLo7ePWbGBHzyJ5mr,7H9YSq7gRvY8uQ8gwEXkWBVwHU9ELmcfXFoYn1oUDAcG,CWXq653WZhAbX6hTrnVBjdfRXK2biHwazb31RWz6bV1F,BszGxJKfsYosxrKoyhmFaxGXUsoBNCx6m4LQvL7yPmqw,C4GKvhPGm8NAydamwSwz5GKWHBJYst4SqRNyBrrhhAWi,HAbhhf2gPDPZFrooJowYsDJ7FMbAaGzwBsibJWmC9trd,2znGATGHTMn38TTXAx1nuih2nFim9CyED6kpW4wZUHU1,7BdwAz1jWhyJ9DGCfi7PnmhXeUoRpxQzdPBVWHKszAFk,BCdoCtbXNry39p3r5PqEtDTZQmukNF28RmWszU1kvULn,8MLetxq7Pp8RA6boYfov5y86nYViZT1ZGLmCJYV5ybMW,D4Q624wCkWGStBqnGU8vkT2yM1mbrJrAxpKu68FBgyTd,4gJvqvnu7VVeFtwHxF8iL7SivhT4pkYCWFAYGXhsqspU,Amb4CgCRWLAvEEEFCKSqh3PZbwSWgx3kFTaJybjbGCWW",
+          "reserve": 1976.4984
+        }
+      ]
+    }
+  ],
+  "tokens": [
+    {
+      "id": "solana",
+      "name": "Solana",
+      "symbol": "sol",
+      "sector": "core",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 38240492579,
+      "volume": 6838376791,
+      "price": 64.49,
+      "r24": -3.93893,
+      "r7": -11.3859,
+      "r30": -29.9971,
+      "caps": [
+        [
+          1795737600000,
+          42027715506.8215
+        ],
+        [
+          1795824000000,
+          42395607174.78587
+        ],
+        [
+          1795910400000,
+          41741671920.618416
+        ],
+        [
+          1795996800000,
+          42258440800.19752
+        ],
+        [
+          1796083200000,
+          42945053230.52537
+        ],
+        [
+          1796169600000,
+          42911203291.13362
+        ],
+        [
+          1796256000000,
+          41756034538.6725
+        ],
+        [
+          1796342400000,
+          40790454896.08355
+        ]
+      ],
+      "historySource": "history-solana"
+    },
+    {
+      "id": "pyth-network",
+      "name": "Pyth Network",
+      "symbol": "pyth",
+      "sector": "core",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 341800011,
+      "volume": 22094044,
+      "price": 0.04340341,
+      "r24": -8.44755,
+      "r7": -12.4532,
+      "r30": -31.1833,
+      "caps": [
+        [
+          1795737600000,
+          385255723.5486428
+        ],
+        [
+          1795824000000,
+          382755873.3912981
+        ],
+        [
+          1795910400000,
+          361185432.22013205
+        ],
+        [
+          1795996800000,
+          360422661.5215061
+        ],
+        [
+          1796083200000,
+          366946185.9572805
+        ],
+        [
+          1796169600000,
+          389811616.7390739
+        ],
+        [
+          1796256000000,
+          379187180.0988029
+        ],
+        [
+          1796342400000,
+          364660824.7051333
+        ]
+      ],
+      "historySource": "history-pyth-network"
+    },
+    {
+      "id": "jupiter-exchange-solana",
+      "name": "Jupiter",
+      "symbol": "jup",
+      "sector": "defi",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 743436102,
+      "volume": 59718101,
+      "price": 0.223969,
+      "r24": -1.25394,
+      "r7": -9.8635,
+      "r30": -9.0035,
+      "caps": [
+        [
+          1795737600000,
+          785241252.4482986
+        ],
+        [
+          1795824000000,
+          824737402.68875
+        ],
+        [
+          1795910400000,
+          791245361.4056079
+        ],
+        [
+          1795996800000,
+          828956197.4719517
+        ],
+        [
+          1796083200000,
+          822530796.4781872
+        ],
+        [
+          1796169600000,
+          792596068.1009109
+        ],
+        [
+          1796256000000,
+          756845623.3470663
+        ],
+        [
+          1796342400000,
+          787907109.4691991
+        ]
+      ],
+      "historySource": "history-jupiter-exchange-solana"
+    },
+    {
+      "id": "raydium",
+      "name": "Raydium",
+      "symbol": "ray",
+      "sector": "defi",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 335364929,
+      "volume": 26749580,
+      "price": 1.24,
+      "r24": -6.17063,
+      "r7": -7.9706,
+      "r30": -23.2013,
+      "caps": [
+        [
+          1795737600000,
+          350568941.3602973
+        ],
+        [
+          1795824000000,
+          351775849.8569112
+        ],
+        [
+          1795910400000,
+          346671943.49653333
+        ],
+        [
+          1795996800000,
+          347075194.58388174
+        ],
+        [
+          1796083200000,
+          363481439.35662067
+        ],
+        [
+          1796169600000,
+          357556962.8515318
+        ],
+        [
+          1796256000000,
+          354462081.3670806
+        ],
+        [
+          1796342400000,
+          353161196.37961066
+        ]
+      ],
+      "historySource": "history-raydium"
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "symbol": "orca",
+      "sector": "defi",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 70919780,
+      "volume": 6209157,
+      "price": 1.17,
+      "r24": -7.10727,
+      "r7": -5.1068,
+      "r30": -19.686,
+      "caps": [
+        [
+          1795737600000,
+          73248747.51761375
+        ],
+        [
+          1795824000000,
+          76241078.38967721
+        ],
+        [
+          1795910400000,
+          73071427.47289146
+        ],
+        [
+          1795996800000,
+          73709417.92489398
+        ],
+        [
+          1796083200000,
+          75921285.25789097
+        ],
+        [
+          1796169600000,
+          74629317.06177855
+        ],
+        [
+          1796256000000,
+          76674435.24684386
+        ],
+        [
+          1796342400000,
+          73806010.67961575
+        ]
+      ],
+      "historySource": "history-orca"
+    },
+    {
+      "id": "render-token",
+      "name": "Render",
+      "symbol": "render",
+      "sector": "depin",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 657818148,
+      "volume": 44719311,
+      "price": 1.18,
+      "r24": -5.71803,
+      "r7": -12.5303,
+      "r30": -22.0941,
+      "caps": [
+        [
+          1795737600000,
+          739723908.5554545
+        ],
+        [
+          1795824000000,
+          773597868.1037785
+        ],
+        [
+          1795910400000,
+          732846977.057686
+        ],
+        [
+          1795996800000,
+          727332698.9764316
+        ],
+        [
+          1796083200000,
+          727493451.9948943
+        ],
+        [
+          1796169600000,
+          714595186.5599957
+        ],
+        [
+          1796256000000,
+          704256062.7515281
+        ],
+        [
+          1796342400000,
+          689270110.420782
+        ]
+      ],
+      "historySource": "history-render-token"
+    },
+    {
+      "id": "grass",
+      "name": "Grass",
+      "symbol": "grass",
+      "sector": "depin",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 216946591,
+      "volume": 24109634,
+      "price": 0.295599,
+      "r24": -11.97883,
+      "r7": -22.5033,
+      "r30": -49.1028,
+      "caps": [
+        [
+          1795737600000,
+          272722690.8485946
+        ],
+        [
+          1795824000000,
+          267680461.31459638
+        ],
+        [
+          1795910400000,
+          254017565.67791697
+        ],
+        [
+          1795996800000,
+          249996885.26395997
+        ],
+        [
+          1796083200000,
+          267617560.87604374
+        ],
+        [
+          1796169600000,
+          275317457.42015266
+        ],
+        [
+          1796256000000,
+          263977406.77667427
+        ],
+        [
+          1796342400000,
+          231708224.34051207
+        ]
+      ],
+      "historySource": "history-grass"
+    },
+    {
+      "id": "helium",
+      "name": "Helium",
+      "symbol": "hnt",
+      "sector": "depin",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 39151158,
+      "volume": 1475205,
+      "price": 0.190056,
+      "r24": -2.67274,
+      "r7": -16.4525,
+      "r30": -44.0189,
+      "caps": [
+        [
+          1795737600000,
+          47648953.08241224
+        ],
+        [
+          1795824000000,
+          46760169.26184809
+        ],
+        [
+          1795910400000,
+          44097435.017030805
+        ],
+        [
+          1795996800000,
+          44506163.03940724
+        ],
+        [
+          1796083200000,
+          43217532.88495614
+        ],
+        [
+          1796169600000,
+          42665617.6288408
+        ],
+        [
+          1796256000000,
+          42017129.12196914
+        ],
+        [
+          1796342400000,
+          39848683.236577526
+        ]
+      ],
+      "historySource": "history-helium"
+    },
+    {
+      "id": "jito-staked-sol",
+      "name": "Jito Staked SOL",
+      "symbol": "jitosol",
+      "sector": "staking",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 648713502,
+      "volume": 30276932,
+      "price": 84.73,
+      "r24": -3.81924,
+      "r7": -11.4229,
+      "r30": -29.7264,
+      "caps": [
+        [
+          1795737600000,
+          714171574.3502411
+        ],
+        [
+          1795824000000,
+          721887247.577923
+        ],
+        [
+          1795910400000,
+          709587385.3569909
+        ],
+        [
+          1795996800000,
+          719717507.3440108
+        ],
+        [
+          1796083200000,
+          731662984.0415136
+        ],
+        [
+          1796169600000,
+          728079986.3888296
+        ],
+        [
+          1796256000000,
+          708764199.7871351
+        ],
+        [
+          1796342400000,
+          691760144.7981176
+        ]
+      ],
+      "historySource": "history-jito-staked-sol"
+    },
+    {
+      "id": "msol",
+      "name": "Marinade Staked SOL",
+      "symbol": "msol",
+      "sector": "staking",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 142554059,
+      "volume": 5409111,
+      "price": 91.65,
+      "r24": -3.79846,
+      "r7": -11.4778,
+      "r30": -29.7626,
+      "caps": [
+        [
+          1795737600000,
+          156893148.79117447
+        ],
+        [
+          1795824000000,
+          158321715.0735357
+        ],
+        [
+          1795910400000,
+          155805932.55417955
+        ],
+        [
+          1795996800000,
+          157680468.64793396
+        ],
+        [
+          1796083200000,
+          160376145.34787205
+        ],
+        [
+          1796169600000,
+          160261057.93763405
+        ],
+        [
+          1796256000000,
+          155999841.3394782
+        ],
+        [
+          1796342400000,
+          152015837.4908291
+        ]
+      ],
+      "historySource": "history-msol"
+    },
+    {
+      "id": "jupiter-staked-sol",
+      "name": "Jupiter Staked SOL",
+      "symbol": "jupsol",
+      "sector": "staking",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 301417981,
+      "volume": 2051004,
+      "price": 78.85,
+      "r24": -3.92916,
+      "r7": -11.4828,
+      "r30": -29.7282,
+      "caps": [
+        [
+          1795737600000,
+          373138916.71266854
+        ],
+        [
+          1795824000000,
+          377131571.7645591
+        ],
+        [
+          1795910400000,
+          371325339.338766
+        ],
+        [
+          1795996800000,
+          378073888.4477188
+        ],
+        [
+          1796083200000,
+          384013003.0128017
+        ],
+        [
+          1796169600000,
+          381018878.4768609
+        ],
+        [
+          1796256000000,
+          375007811.3073669
+        ],
+        [
+          1796342400000,
+          375915394.85729915
+        ]
+      ],
+      "historySource": "history-jupiter-staked-sol"
+    },
+    {
+      "id": "bonk",
+      "name": "Bonk",
+      "symbol": "bonk",
+      "sector": "memes",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 174269709,
+      "volume": 24279172,
+      "price": 0.00000198,
+      "r24": -5.92353,
+      "r7": -9.4871,
+      "r30": -34.0115,
+      "caps": [
+        [
+          1795737600000,
+          191117289.45266876
+        ],
+        [
+          1795824000000,
+          192162624.10460272
+        ],
+        [
+          1795910400000,
+          182394344.79820928
+        ],
+        [
+          1795996800000,
+          181763630.19540402
+        ],
+        [
+          1796083200000,
+          189651200.53897822
+        ],
+        [
+          1796169600000,
+          186876431.54751232
+        ],
+        [
+          1796256000000,
+          184363645.00120834
+        ],
+        [
+          1796342400000,
+          180874154.7565344
+        ]
+      ],
+      "historySource": "history-bonk"
+    },
+    {
+      "id": "dogwifcoin",
+      "name": "dogwifhat",
+      "symbol": "wif",
+      "sector": "memes",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 136522605,
+      "volume": 56186855,
+      "price": 0.136669,
+      "r24": -0.53079,
+      "r7": -2.4771,
+      "r30": -20.6629,
+      "caps": [
+        [
+          1795737600000,
+          135763550.27135554
+        ],
+        [
+          1795824000000,
+          143357208.31978863
+        ],
+        [
+          1795910400000,
+          135405627.79457888
+        ],
+        [
+          1795996800000,
+          136656944.33621052
+        ],
+        [
+          1796083200000,
+          140255579.95900118
+        ],
+        [
+          1796169600000,
+          136741738.84353635
+        ],
+        [
+          1796256000000,
+          136763153.31664786
+        ],
+        [
+          1796342400000,
+          135029368.3838033
+        ]
+      ],
+      "historySource": "history-dogwifcoin"
+    },
+    {
+      "id": "fartcoin",
+      "name": "Fartcoin",
+      "symbol": "fartcoin",
+      "sector": "memes",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 75929167,
+      "volume": 13213330,
+      "price": 0.075936,
+      "r24": -9.12361,
+      "r7": -7.346,
+      "r30": -36.1452,
+      "caps": [
+        [
+          1795737600000,
+          81001142.73109952
+        ],
+        [
+          1795824000000,
+          80589144.64399132
+        ],
+        [
+          1795910400000,
+          77378929.0644244
+        ],
+        [
+          1795996800000,
+          77547321.7392941
+        ],
+        [
+          1796083200000,
+          83346747.64926584
+        ],
+        [
+          1796169600000,
+          83765817.57918632
+        ],
+        [
+          1796256000000,
+          82802797.39119679
+        ],
+        [
+          1796342400000,
+          81138198.52350579
+        ]
+      ],
+      "historySource": "history-fartcoin"
+    },
+    {
+      "id": "usd-coin",
+      "name": "USDC",
+      "symbol": "usdc",
+      "sector": "stable",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 68305789229,
+      "volume": 28401598992,
+      "price": 0.999097,
+      "r24": -0.01718,
+      "r7": -0.0604,
+      "r30": -0.0387,
+      "caps": [
+        [
+          1795737600000,
+          69230367390.80545
+        ],
+        [
+          1795824000000,
+          69187581398.11426
+        ],
+        [
+          1795910400000,
+          69542413498.38585
+        ],
+        [
+          1795996800000,
+          69458520344.4271
+        ],
+        [
+          1796083200000,
+          69130364859.791
+        ],
+        [
+          1796169600000,
+          68790493177.58453
+        ],
+        [
+          1796256000000,
+          68547698477.803
+        ],
+        [
+          1796342400000,
+          68381762158.413605
+        ]
+      ],
+      "historySource": "history-usd-coin"
+    },
+    {
+      "id": "tether",
+      "name": "Tether",
+      "symbol": "usdt",
+      "sector": "stable",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 172445800695,
+      "volume": 109137638839,
+      "price": 0.998656,
+      "r24": -0.01847,
+      "r7": -0.0542,
+      "r30": -0.038,
+      "caps": [
+        [
+          1795737600000,
+          173837733443.00925
+        ],
+        [
+          1795824000000,
+          173884268402.74167
+        ],
+        [
+          1795910400000,
+          173588660498.10394
+        ],
+        [
+          1795996800000,
+          173589175565.51102
+        ],
+        [
+          1796083200000,
+          173519180695.35178
+        ],
+        [
+          1796169600000,
+          173198152236.83084
+        ],
+        [
+          1796256000000,
+          173246643647.4591
+        ],
+        [
+          1796342400000,
+          173064045273.04156
+        ]
+      ],
+      "historySource": "history-tether"
+    },
+    {
+      "id": "pax-gold",
+      "name": "PAX Gold",
+      "symbol": "paxg",
+      "sector": "rwa",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 1655306614,
+      "volume": 190772704,
+      "price": 3700.5,
+      "r24": -1.2313,
+      "r7": 2.0341,
+      "r30": -8.2342,
+      "caps": [
+        [
+          1795737600000,
+          1591451841.4972086
+        ],
+        [
+          1795824000000,
+          1633184817.2257564
+        ],
+        [
+          1795910400000,
+          1632482575.9501598
+        ],
+        [
+          1795996800000,
+          1647536802.3198135
+        ],
+        [
+          1796083200000,
+          1615566095.588711
+        ],
+        [
+          1796169600000,
+          1605681597.429116
+        ],
+        [
+          1796256000000,
+          1624444195.659825
+        ],
+        [
+          1796342400000,
+          1660998179.777461
+        ]
+      ],
+      "historySource": "history-pax-gold"
+    },
+    {
+      "id": "ondo-us-dollar-yield",
+      "name": "Ondo US Dollar Yield",
+      "symbol": "usdy",
+      "sector": "rwa",
+      "updatedAt": "2026-12-04T15:22:53.000Z",
+      "source": "markets",
+      "cap": 2376780193,
+      "volume": 8426013,
+      "price": 1.15,
+      "r24": 0.05285,
+      "r7": 0.0633,
+      "r30": 0.4918,
+      "caps": [
+        [
+          1795737600000,
+          2373214548.0988345
+        ],
+        [
+          1795824000000,
+          2375205798.8761535
+        ],
+        [
+          1795910400000,
+          2375825090.3936133
+        ],
+        [
+          1795996800000,
+          2376384836.23774
+        ],
+        [
+          1796083200000,
+          2376198288.3493433
+        ],
+        [
+          1796169600000,
+          2376114611.243672
+        ],
+        [
+          1796256000000,
+          2377211612.8788214
+        ],
+        [
+          1796342400000,
+          2378292942.2069316
+        ]
+      ],
+      "historySource": "history-ondo-us-dollar-yield"
+    }
+  ],
+  "treasuries": {
+    "bitcoin": {
+      "source": "treasury-bitcoin",
+      "totalHoldings": 1282958.2192943657,
+      "providerValue": 65562167851.08528,
+      "marketCapDominance": 6.11,
+      "companies": [
+        {
+          "name": "Strategy",
+          "symbol": "MSTR.US",
+          "country": "US",
+          "holdings": 852500,
+          "entry": 64299007680,
+          "providerMark": 43564745330.35922,
+          "supplyShare": 4.06,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Metaplanet",
+          "symbol": "3350.T",
+          "country": "JP",
+          "holdings": 44000,
+          "entry": 3896249023.48,
+          "providerMark": 2248502984.7927337,
+          "supplyShare": 0.21,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Twenty One Capital",
+          "symbol": "XXI.US",
+          "country": "US",
+          "holdings": 43514,
+          "entry": 0,
+          "providerMark": 2223667247.278887,
+          "supplyShare": 0.207,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Strive",
+          "symbol": "ASST.US",
+          "country": "US",
+          "holdings": 43452,
+          "entry": 3810255144,
+          "providerMark": 2220498902.163952,
+          "supplyShare": 0.207,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitcoin Standard Treasury Company",
+          "symbol": "CEPO.US",
+          "country": "US",
+          "holdings": 30021,
+          "entry": 0,
+          "providerMark": 1534143366.0559697,
+          "supplyShare": 0.143,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bullish",
+          "symbol": "BLSH.US",
+          "country": "US",
+          "holdings": 23800,
+          "entry": 0,
+          "providerMark": 1216235705.4106152,
+          "supplyShare": 0.113,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Galaxy Digital Holdings Ltd",
+          "symbol": "GLXY.US",
+          "country": "US",
+          "holdings": 21084,
+          "entry": 1307858000,
+          "providerMark": 1077441748.4402273,
+          "supplyShare": 0.1,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "MARA Holdings",
+          "symbol": "MARA.US",
+          "country": "US",
+          "holdings": 20415,
+          "entry": 0,
+          "providerMark": 1043254282.603265,
+          "supplyShare": 0.097,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Space Exploration Technologies Corp.",
+          "symbol": "SPCX",
+          "country": "US",
+          "holdings": 18712,
+          "entry": 661000000,
+          "providerMark": 956226996.6236736,
+          "supplyShare": 0.089,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Coinbase Global",
+          "symbol": "COIN.US",
+          "country": "US",
+          "holdings": 17954,
+          "entry": 1258890000,
+          "providerMark": 917491422.4765624,
+          "supplyShare": 0.085,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Hut 8 Mining Corp",
+          "symbol": "HUT.US",
+          "country": "US",
+          "holdings": 13696,
+          "entry": 0,
+          "providerMark": 699897656.357302,
+          "supplyShare": 0.065,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "CleanSpark",
+          "symbol": "CLSK.US",
+          "country": "US",
+          "holdings": 13470,
+          "entry": 0,
+          "providerMark": 688348527.3899574,
+          "supplyShare": 0.064,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Tesla",
+          "symbol": "TSLA.US",
+          "country": "US",
+          "holdings": 11509,
+          "entry": 386000000,
+          "providerMark": 588136837.5449903,
+          "supplyShare": 0.055,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Trump Media & Technology Group Corp.",
+          "symbol": "DJT.US",
+          "country": "US",
+          "holdings": 9542.16,
+          "entry": 1131024300,
+          "providerMark": 487626710.0311326,
+          "supplyShare": 0.045,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Block",
+          "symbol": "XYZ.US",
+          "country": "US",
+          "holdings": 9237,
+          "entry": 0,
+          "providerMark": 472032319.7847837,
+          "supplyShare": 0.044,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "American Bitcoin",
+          "symbol": "ABTC.US",
+          "country": "US",
+          "holdings": 8427,
+          "entry": 0,
+          "providerMark": 430639423.928372,
+          "supplyShare": 0.04,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "GD Culture Group",
+          "symbol": "GDC.US",
+          "country": "CN",
+          "holdings": 7500,
+          "entry": 841504760,
+          "providerMark": 383267554.22603416,
+          "supplyShare": 0.036,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Gemini Space Station",
+          "symbol": "GEMI.US",
+          "country": "US",
+          "holdings": 4827,
+          "entry": 235186000,
+          "providerMark": 246670997.8998756,
+          "supplyShare": 0.023,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Silvia (formerly ProCap Financial)",
+          "symbol": "BRR.US",
+          "country": "US",
+          "holdings": 4590,
+          "entry": 0,
+          "providerMark": 234559743.1863329,
+          "supplyShare": 0.022,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Nakamoto Inc (formerly KindlyMD)",
+          "symbol": "NAKA.US",
+          "country": "US",
+          "holdings": 4467,
+          "entry": 0,
+          "providerMark": 228274155.29702595,
+          "supplyShare": 0.021,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Boyaa Interactive International Limited",
+          "symbol": "434.HK",
+          "country": "HK",
+          "holdings": 4091,
+          "entry": 278654374,
+          "providerMark": 209059675.2451608,
+          "supplyShare": 0.019,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "OranjeBTC",
+          "symbol": "OBTC3.SA",
+          "country": "BR",
+          "holdings": 3950,
+          "entry": 407708669.3949999,
+          "providerMark": 201854245.22571135,
+          "supplyShare": 0.019,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "BitGo Holdings",
+          "symbol": "BTGO.US",
+          "country": "US",
+          "holdings": 3854,
+          "entry": 257424000,
+          "providerMark": 196948420.5316181,
+          "supplyShare": 0.018,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitcoin Group SE",
+          "symbol": "ADE.DE",
+          "country": "DE",
+          "holdings": 3605,
+          "entry": 0,
+          "providerMark": 184223937.73131377,
+          "supplyShare": 0.017,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Capital B",
+          "symbol": "ALCPB.PA",
+          "country": "FR",
+          "holdings": 3550,
+          "entry": 361185280.31,
+          "providerMark": 181413309.00032285,
+          "supplyShare": 0.017,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Empery Digital",
+          "symbol": "EMPD.US",
+          "country": "US",
+          "holdings": 2914,
+          "entry": 0,
+          "providerMark": 148912220.40195516,
+          "supplyShare": 0.014,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "DDC Enterprise Limited",
+          "symbol": "DDC.US",
+          "country": "US",
+          "holdings": 2899,
+          "entry": 226713396,
+          "providerMark": 148145685.29350308,
+          "supplyShare": 0.014,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Ionic Digital",
+          "symbol": "IOND.US",
+          "country": "US",
+          "holdings": 2882,
+          "entry": 0,
+          "providerMark": 147276945.50392407,
+          "supplyShare": 0.014,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "The Smarter Web Company PLC",
+          "symbol": "SWC.L",
+          "country": "GB",
+          "holdings": 2746.9990872999997,
+          "entry": 321114162.6709774,
+          "providerMark": 140378082.8867492,
+          "supplyShare": 0.013,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "DeFi Technologies",
+          "symbol": "DEFI.NE",
+          "country": "CA",
+          "holdings": 2596.9563,
+          "entry": 0,
+          "providerMark": 132710545.27105215,
+          "supplyShare": 0.012,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Riot Platforms",
+          "symbol": "RIOT.US",
+          "country": "US",
+          "holdings": 2418,
+          "entry": 0,
+          "providerMark": 123565459.48247342,
+          "supplyShare": 0.012,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Microcloud Hologram",
+          "symbol": "HOLO.US",
+          "country": "KY",
+          "holdings": 2353,
+          "entry": 197652000,
+          "providerMark": 120243807.34584779,
+          "supplyShare": 0.011,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "BITFUFU",
+          "symbol": "FUFU.US",
+          "country": "SG",
+          "holdings": 1830,
+          "entry": 0,
+          "providerMark": 93517283.23115234,
+          "supplyShare": 0.009,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Canaan",
+          "symbol": "CAN.US",
+          "country": "US",
+          "holdings": 1826,
+          "entry": 0,
+          "providerMark": 93312873.86889845,
+          "supplyShare": 0.009,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "NEXON Co., Ltd.",
+          "symbol": "3659.T",
+          "country": "JP",
+          "holdings": 1717,
+          "entry": 99974042,
+          "providerMark": 87742718.7474801,
+          "supplyShare": 0.008,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Remixpoint",
+          "symbol": "3825.T",
+          "country": "JP",
+          "holdings": 1501.2708680499998,
+          "entry": 147280200.19,
+          "providerMark": 76718455.17710917,
+          "supplyShare": 0.007,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Cipher Digital Inc (formerly Cipher Mining)",
+          "symbol": "CIFR.US",
+          "country": "US",
+          "holdings": 1500,
+          "entry": 0,
+          "providerMark": 76653510.84520684,
+          "supplyShare": 0.007,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Anap Holdings",
+          "symbol": "3189.T",
+          "country": "JP",
+          "holdings": 1431.9716,
+          "entry": 134742980.29,
+          "providerMark": 73177100.38041879,
+          "supplyShare": 0.007,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Treasury",
+          "symbol": "NEDSE.AS",
+          "country": "NL",
+          "holdings": 1111,
+          "entry": 0,
+          "providerMark": 56774700.36601653,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Hyperscale Data",
+          "symbol": "GPUS.US",
+          "country": "US",
+          "holdings": 1106.0467,
+          "entry": 0,
+          "providerMark": 56521575.14250349,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "H100 Group",
+          "symbol": "H100",
+          "country": "SE",
+          "holdings": 1051.0500000000002,
+          "entry": 81081366.86,
+          "providerMark": 53711115.04923644,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "ZOOZ",
+          "symbol": "ZOOZ.TA",
+          "country": "IL",
+          "holdings": 1036,
+          "entry": 120377900,
+          "providerMark": 52942024.82375619,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Cango",
+          "symbol": "CANG.US",
+          "country": "CN",
+          "holdings": 1025.69,
+          "entry": 0,
+          "providerMark": 52415159.6925468,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "USBC",
+          "symbol": "USBC.US",
+          "country": "US",
+          "holdings": 1000,
+          "entry": 0,
+          "providerMark": 51102340.56347123,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Apimeds Pharmaceuticals US Inc",
+          "symbol": "APUS.US",
+          "country": "US",
+          "holdings": 1000,
+          "entry": 0,
+          "providerMark": 51102340.56347123,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Nano Labs",
+          "symbol": "NA.US",
+          "country": "CN",
+          "holdings": 1000,
+          "entry": 0,
+          "providerMark": 51102340.56347123,
+          "supplyShare": 0.005,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Core Scientific",
+          "symbol": "CORZ.US",
+          "country": "US",
+          "holdings": 848,
+          "entry": 0,
+          "providerMark": 43334784.7978236,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Figma",
+          "symbol": "FIG.US",
+          "country": "US",
+          "holdings": 842.6,
+          "entry": 55000000,
+          "providerMark": 43058832.15878085,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Ming Shing Group",
+          "symbol": "MSW.US",
+          "country": "HK",
+          "holdings": 833,
+          "entry": 74345315,
+          "providerMark": 42568249.68937153,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Fold Holdings",
+          "symbol": "FLD.US",
+          "country": "US",
+          "holdings": 827,
+          "entry": 0,
+          "providerMark": 42261635.6459907,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Yueda Digital Holding",
+          "symbol": "YDKG.US",
+          "country": "KY",
+          "holdings": 819.07,
+          "entry": 0,
+          "providerMark": 41856394.08532237,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "SOS Limited",
+          "symbol": "SOS.US",
+          "country": "CN",
+          "holdings": 802.8,
+          "entry": 0,
+          "providerMark": 41024959.0043547,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Convano",
+          "symbol": "6574.T",
+          "country": "JP",
+          "holdings": 762.68,
+          "entry": 0,
+          "providerMark": 38974733.10094824,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitcoin Treasury Corp",
+          "symbol": "BTCT.V",
+          "country": "CA",
+          "holdings": 759.31,
+          "entry": 0,
+          "providerMark": 38802518.21324933,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Aker ASA",
+          "symbol": "AKER.OL",
+          "country": "NO",
+          "holdings": 754,
+          "entry": 40661712,
+          "providerMark": 38531164.7848573,
+          "supplyShare": 0.004,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "CIMG",
+          "symbol": "CIMG",
+          "country": "CN",
+          "holdings": 730,
+          "entry": 0,
+          "providerMark": 37304708.611333996,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Exodus Movement",
+          "symbol": "EXOD.US",
+          "country": "US",
+          "holdings": 656,
+          "entry": 0,
+          "providerMark": 33523135.409637123,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Phoenix Group PLC",
+          "symbol": "PHX.AD",
+          "country": "AE",
+          "holdings": 641,
+          "entry": 0,
+          "providerMark": 32756600.301185057,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Méliuz",
+          "symbol": "CASH3.SA",
+          "country": "BR",
+          "holdings": 604.69,
+          "entry": 62478384.87,
+          "providerMark": 30901074.315325417,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "MercadoLibre",
+          "symbol": "MELI.BA",
+          "country": "AR",
+          "holdings": 570.4,
+          "entry": 22000000,
+          "providerMark": 29148775.057403985,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitmax Co",
+          "symbol": "377030.KQ",
+          "country": "KR",
+          "holdings": 551.2082,
+          "entry": 56784205.3375,
+          "providerMark": 28168029.15777796,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Alliance Resource Partners, L.P.",
+          "symbol": "ARLP.US",
+          "country": "US",
+          "holdings": 541.39,
+          "entry": 24496000,
+          "providerMark": 27666296.157657687,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Samara Asset Group",
+          "symbol": "SRAG.DU",
+          "country": "MT",
+          "holdings": 540,
+          "entry": 0,
+          "providerMark": 27595263.90427446,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Figure Technology Solutions",
+          "symbol": "FIGR.US",
+          "country": "US",
+          "holdings": 527,
+          "entry": 0,
+          "providerMark": 26930933.476949334,
+          "supplyShare": 0.003,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Prenetics",
+          "symbol": "PRE.US",
+          "country": "KY",
+          "holdings": 510.0341,
+          "entry": 54369635.06,
+          "providerMark": 26063936.27718354,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Next Technology Holding",
+          "symbol": "NXTT.US",
+          "country": "CN",
+          "holdings": 500,
+          "entry": 0,
+          "providerMark": 25551170.281735614,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "3U Holding AG",
+          "symbol": "UUU.DE",
+          "country": "DE",
+          "holdings": 427.1,
+          "entry": 0,
+          "providerMark": 21825809.65465856,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Neptune Digital Assets",
+          "symbol": "NDA.V",
+          "country": "CA",
+          "holdings": 417,
+          "entry": 0,
+          "providerMark": 21309676.0149675,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Virtu Financial",
+          "symbol": "VIRT.US",
+          "country": "US",
+          "holdings": 410,
+          "entry": 38199275,
+          "providerMark": 20951959.631023202,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "DMG Blockchain Solutions",
+          "symbol": "DMGI.V",
+          "country": "CA",
+          "holdings": 398,
+          "entry": 0,
+          "providerMark": 20338731.54426155,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Power Compute (previously LM Funding America)",
+          "symbol": "PWCM.US",
+          "country": "US",
+          "holdings": 356.3,
+          "entry": 0,
+          "providerMark": 18207763.942764796,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Net Holding A.S.",
+          "symbol": "NTHOL.E.IS",
+          "country": "TR",
+          "holdings": 352,
+          "entry": 0,
+          "providerMark": 17988023.878341872,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Consensus Mining & Seigniorage",
+          "symbol": "CMSG",
+          "country": "US",
+          "holdings": 346,
+          "entry": 16838809,
+          "providerMark": 17681409.834961046,
+          "supplyShare": 0.002,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Angel Studios Inc",
+          "symbol": "ANGX.US",
+          "country": "US",
+          "holdings": 303.1,
+          "entry": 18819028,
+          "providerMark": 15489119.424788129,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "POP Culture Group Co. Ltd. ",
+          "symbol": "CPOP.US",
+          "country": "CN",
+          "holdings": 300,
+          "entry": 33000000,
+          "providerMark": 15330702.169041367,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitplanet Co",
+          "symbol": "049470.KQ",
+          "country": "KR",
+          "holdings": 300,
+          "entry": 31618417.5,
+          "providerMark": 15330702.169041367,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "S-Science Company",
+          "symbol": "5721.T",
+          "country": "JP",
+          "holdings": 296.2406218,
+          "entry": 34000000,
+          "providerMark": 15138589.143958079,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "The9 Limited",
+          "symbol": "NCTY.US",
+          "country": "CN",
+          "holdings": 285,
+          "entry": 0,
+          "providerMark": 14564167.060589299,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "DigitalX",
+          "symbol": "DCC.AX",
+          "country": "AU",
+          "holdings": 284,
+          "entry": 0,
+          "providerMark": 14513064.720025828,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "LQWD Technologies Corp.",
+          "symbol": "LQWD.V",
+          "country": "CA",
+          "holdings": 267,
+          "entry": 20660513,
+          "providerMark": 13644324.930446817,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Phoenix Digital Assets",
+          "symbol": "PNIX.AQ",
+          "country": "GB",
+          "holdings": 247,
+          "entry": 0,
+          "providerMark": 12622278.119177392,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Coinshares International Limited",
+          "symbol": "CS.ST",
+          "country": "JE",
+          "holdings": 236,
+          "entry": 0,
+          "providerMark": 12060152.372979209,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "WEMADE",
+          "symbol": "112040.KQ",
+          "country": "KR",
+          "holdings": 223,
+          "entry": 20952857,
+          "providerMark": 11395821.945654083,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Vanadi Coffee, SA",
+          "symbol": "VANA.MC",
+          "country": "ES",
+          "holdings": 213,
+          "entry": 21203626.64,
+          "providerMark": 10884798.54001937,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "RUM Group Inc (formerly Rumble)",
+          "symbol": "RUM.US",
+          "country": "CA",
+          "holdings": 210.8,
+          "entry": 0,
+          "providerMark": 10772373.390779734,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Parataxis Korea",
+          "symbol": "288330.KQ",
+          "country": "KR",
+          "holdings": 200,
+          "entry": 0,
+          "providerMark": 10220468.112694245,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "BitMine Immersion",
+          "symbol": "BMNR.US",
+          "country": "US",
+          "holdings": 198,
+          "entry": 0,
+          "providerMark": 10118263.431567302,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Coinsilium",
+          "symbol": "COIN.AQ",
+          "country": "GI",
+          "holdings": 182,
+          "entry": 19143128,
+          "providerMark": 9300625.982551763,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Matador Technologies",
+          "symbol": "MATA.V",
+          "country": "CA",
+          "holdings": 175,
+          "entry": 0,
+          "providerMark": 8942909.598607464,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitcoin Treasury Capital",
+          "symbol": "BTC-B.SE",
+          "country": "SE",
+          "holdings": 167.33,
+          "entry": 20469804,
+          "providerMark": 8550954.64648564,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "HIVE Digital Technologies",
+          "symbol": "HIVE.US",
+          "country": "CA",
+          "holdings": 166,
+          "entry": 0,
+          "providerMark": 8482988.533536224,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "The Brooker Group",
+          "symbol": "BTC.BK",
+          "country": "TH",
+          "holdings": 164.7,
+          "entry": 0,
+          "providerMark": 8416555.490803711,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "FRMO Corp.",
+          "symbol": "FRMO.US",
+          "country": "US",
+          "holdings": 159.1,
+          "entry": 3997299,
+          "providerMark": 8130382.383648272,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "B HODL",
+          "symbol": "HODL.AQ",
+          "country": "GB",
+          "holdings": 158.211,
+          "entry": 17700339.29,
+          "providerMark": 8084952.402887346,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Genius Group",
+          "symbol": "GNS.US",
+          "country": "SG",
+          "holdings": 154,
+          "entry": 0,
+          "providerMark": 7869760.446774568,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Sixty-Six Capital",
+          "symbol": "SIX.CN",
+          "country": "CA",
+          "holdings": 148.8,
+          "entry": 0,
+          "providerMark": 7604028.275844518,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "K33 AB",
+          "symbol": "K33.ST",
+          "country": "NO",
+          "holdings": 141,
+          "entry": 16528579.77,
+          "providerMark": 7205430.019449443,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "BTCS S.A.",
+          "symbol": "BTF.WA",
+          "country": "PL",
+          "holdings": 137.6719,
+          "entry": 15432238,
+          "providerMark": 7035356.319820154,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Vaultz Capital",
+          "symbol": "V3TC.AQ",
+          "country": "GB",
+          "holdings": 135,
+          "entry": 10133892,
+          "providerMark": 6898815.976068615,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Horizon Kinetics Holding Corp",
+          "symbol": "HKHC.US",
+          "country": "US",
+          "holdings": 131,
+          "entry": 1702000,
+          "providerMark": 6694406.61381473,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Neowiz holdings",
+          "symbol": "042420.KQ",
+          "country": "KR",
+          "holdings": 123,
+          "entry": 7088982,
+          "providerMark": 6285587.889306961,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "DigiPowerX",
+          "symbol": "DGX.V",
+          "country": "US",
+          "holdings": 112,
+          "entry": 0,
+          "providerMark": 5723462.143108777,
+          "supplyShare": 0.001,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitcoin Depot (filed for Chapter 11 Bankruptcy)",
+          "symbol": "BTM.US",
+          "country": "US",
+          "holdings": 100,
+          "entry": 0,
+          "providerMark": 5110234.056347122,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "BIGG Digital Assets",
+          "symbol": "BIGG.V",
+          "country": "CA",
+          "holdings": 100,
+          "entry": 0,
+          "providerMark": 5110234.056347122,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Lion Group Holding",
+          "symbol": "LGHL.US",
+          "country": "SG",
+          "holdings": 88.49,
+          "entry": 0,
+          "providerMark": 4522046.1164615685,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "London Bitcoin Company (formerly Vinanz)",
+          "symbol": "BTC.L",
+          "country": "GB",
+          "holdings": 85.97,
+          "entry": 8866709,
+          "providerMark": 4393268.218241621,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Belgravia Hartford Capital",
+          "symbol": "BLGV.CN",
+          "country": "CA",
+          "holdings": 83.13,
+          "entry": 8723373,
+          "providerMark": 4248137.571041363,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Gumi Inc",
+          "symbol": "3903.T",
+          "country": "JP",
+          "holdings": 80.352,
+          "entry": 6891692.4722,
+          "providerMark": 4106175.26895604,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "YUXING",
+          "symbol": "8005.HK",
+          "country": "HK",
+          "holdings": 78.2,
+          "entry": 6331072,
+          "providerMark": 3996203.0320634497,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "RSXYZ PCL",
+          "symbol": "XYZ.BK",
+          "country": "TH",
+          "holdings": 74.97,
+          "entry": 8443768.08,
+          "providerMark": 3831142.472043438,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Circle Internet Group",
+          "symbol": "CRCL.US",
+          "country": "US",
+          "holdings": 74,
+          "entry": 2228000,
+          "providerMark": 3781573.201696871,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitcoin Well",
+          "symbol": "BTCW.V",
+          "country": "CA",
+          "holdings": 68.986,
+          "entry": 7799640,
+          "providerMark": 3525346.066111626,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Stack BTC",
+          "symbol": "KASH.AQ",
+          "country": "GB",
+          "holdings": 68.1898,
+          "entry": 4635489.92,
+          "providerMark": 3484658.3825549902,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "SBC Medical Group Holdings",
+          "symbol": "SBC.US",
+          "country": "JP",
+          "holdings": 66,
+          "entry": 0,
+          "providerMark": 3372754.477189101,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "XCE Connecting Excellence Group",
+          "symbol": "XCE.AQ",
+          "country": "GB",
+          "holdings": 62.92474228,
+          "entry": 4276219.68,
+          "providerMark": 3215601.609861217,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "AtaiBeckley Inc (formerly ATAI Life Sciences N.V.)",
+          "symbol": "ATAI.US",
+          "country": "DE",
+          "holdings": 58,
+          "entry": 5000000,
+          "providerMark": 2963935.7526813312,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Orion Digital Corp (formerly Mogo)",
+          "symbol": "ORIO.TO",
+          "country": "CA",
+          "holdings": 50,
+          "entry": 0,
+          "providerMark": 2555117.028173561,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Datacentrex (formerly Thumzup Media)",
+          "symbol": "DTCX.US",
+          "country": "US",
+          "holdings": 46,
+          "entry": 3861519,
+          "providerMark": 2350707.6659196764,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Linekong Interactive Group Co., Ltd",
+          "symbol": "8267.HK",
+          "country": "CN",
+          "holdings": 44.2,
+          "entry": 1240000.06,
+          "providerMark": 2258723.452905428,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Robin Energy",
+          "symbol": "RBNE.US",
+          "country": "CY",
+          "holdings": 43.95,
+          "entry": 5000000,
+          "providerMark": 2245947.8677645605,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "BitStrat Holdings",
+          "symbol": "6113.HK",
+          "country": "HK",
+          "holdings": 43.41,
+          "entry": 4990000,
+          "providerMark": 2218352.603860286,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "LiveOne",
+          "symbol": "LVO.US",
+          "country": "US",
+          "holdings": 43.15,
+          "entry": 5000000,
+          "providerMark": 2205065.995313783,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "WonderFi (acquired by Robinhood)",
+          "symbol": "WNDR.TO",
+          "country": "CA",
+          "holdings": 39.8,
+          "entry": 0,
+          "providerMark": 2033873.1544261547,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "AI Fusion Capital Group",
+          "symbol": "254A.T",
+          "country": "JP",
+          "holdings": 37.77449278,
+          "entry": 2572959.89,
+          "providerMark": 1930364.9946559449,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "ACE Digital",
+          "symbol": "ACED.OL",
+          "country": "NO",
+          "holdings": 32.52,
+          "entry": 0,
+          "providerMark": 1661848.1151240843,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "aifinyo",
+          "symbol": "EBEN.HM",
+          "country": "DE",
+          "holdings": 30.9,
+          "entry": 0,
+          "providerMark": 1579062.323411261,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "AsiaStrategy",
+          "symbol": "SORA.US",
+          "country": "HK",
+          "holdings": 30,
+          "entry": 0,
+          "providerMark": 1533070.2169041368,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Moon Inc",
+          "symbol": "1723.HK",
+          "country": "HK",
+          "holdings": 29.48,
+          "entry": 2588000,
+          "providerMark": 1506496.9998111317,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Planet Ventures",
+          "symbol": "PXI.CA",
+          "country": "CA",
+          "holdings": 28.88613453,
+          "entry": 3298657.5,
+          "providerMark": 1476149.0843143058,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Fragbite Group",
+          "symbol": "FRAG.ST",
+          "country": "SE",
+          "holdings": 28.88,
+          "entry": 3355462.9432,
+          "providerMark": 1475835.595473049,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Crypto Blockchain Industries",
+          "symbol": "ALCBI.PA",
+          "country": "FR",
+          "holdings": 28.76,
+          "entry": 0,
+          "providerMark": 1469703.3146054323,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "DarkHorse Technologies (previously Sphere 3D)",
+          "symbol": "DRK.US",
+          "country": "US",
+          "holdings": 22.7,
+          "entry": 0,
+          "providerMark": 1160023.1307907968,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "DevvStream",
+          "symbol": "DEVS",
+          "country": "CA",
+          "holdings": 22.229,
+          "entry": 0,
+          "providerMark": 1135953.9283854018,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "KR1 plc",
+          "symbol": "KR1.L",
+          "country": "GB",
+          "holdings": 21,
+          "entry": 0,
+          "providerMark": 1073149.1518328958,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Murano",
+          "symbol": "MRNO.US",
+          "country": "MX",
+          "holdings": 21,
+          "entry": 0,
+          "providerMark": 1073149.1518328958,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Falconedge",
+          "symbol": "EDGE.AQ",
+          "country": "GB",
+          "holdings": 20.27868929,
+          "entry": 1990297.26,
+          "providerMark": 1036288.4862783964,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Hamak Strategy",
+          "symbol": "HAMA.L",
+          "country": "VG",
+          "holdings": 20,
+          "entry": 2355935.4,
+          "providerMark": 1022046.8112694245,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Norwegian Block Exchange",
+          "symbol": "NBX.OL",
+          "country": "NO",
+          "holdings": 19.1,
+          "entry": 0,
+          "providerMark": 976054.7047623004,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "CDT Equity ",
+          "symbol": "CDT.US",
+          "country": "US",
+          "holdings": 17.9090111,
+          "entry": 2002506.19,
+          "providerMark": 915192.3843871864,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Merchant Bankers Co (MBK)",
+          "symbol": "3121.T",
+          "country": "JP",
+          "holdings": 17.6,
+          "entry": 1932261,
+          "providerMark": 899401.1939170936,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Abits Group",
+          "symbol": "ABTS.US",
+          "country": "US",
+          "holdings": 15.7,
+          "entry": 0,
+          "providerMark": 802306.7468464982,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Value Creation",
+          "symbol": "9238.T",
+          "country": "JP",
+          "holdings": 15.15639919,
+          "entry": 1553602.55,
+          "providerMark": 774527.4731232994,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "iPower",
+          "symbol": "IPW.US",
+          "country": "US",
+          "holdings": 15.1,
+          "entry": 1325400,
+          "providerMark": 771645.3425084155,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Globant",
+          "symbol": "GLOB.US",
+          "country": "US",
+          "holdings": 15,
+          "entry": 500000,
+          "providerMark": 766535.1084520684,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Kontrol Technologies",
+          "symbol": "KNR.NE",
+          "country": "CA",
+          "holdings": 14.16406341,
+          "entry": 0,
+          "providerMark": 723816.7921404216,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Digital Commodities Inc",
+          "symbol": "DIGI.CA",
+          "country": "CA",
+          "holdings": 13.08,
+          "entry": 1690598,
+          "providerMark": 668418.6145702036,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Locate Technologies",
+          "symbol": "LOC.NZ",
+          "country": "AU",
+          "holdings": 12.3,
+          "entry": 1446773.36,
+          "providerMark": 628558.7889306961,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Goobit Group",
+          "symbol": "BTCX.ST",
+          "country": "SE",
+          "holdings": 11.6491,
+          "entry": 1250000,
+          "providerMark": 595296.2754579326,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Kitabo",
+          "symbol": "3409.T",
+          "country": "JP",
+          "holdings": 11.54,
+          "entry": 1239837.22,
+          "providerMark": 589721.010102458,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "NOMAD Power Solutions (formerly LIXTE Biotechnology)",
+          "symbol": "NMAD.US",
+          "country": "US",
+          "holdings": 10.5,
+          "entry": 0,
+          "providerMark": 536574.5759164479,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Walnut Capital Limited",
+          "symbol": "0905.HK",
+          "country": "HK",
+          "holdings": 10,
+          "entry": 0,
+          "providerMark": 511023.40563471225,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Blue Star Capital",
+          "symbol": "BLU.L",
+          "country": "GB",
+          "holdings": 9.26732,
+          "entry": 1075076.49,
+          "providerMark": 473581.74275066814,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "SATO Technologies Corp",
+          "symbol": "SATO.V",
+          "country": "CA",
+          "holdings": 9,
+          "entry": 0,
+          "providerMark": 459921.065071241,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Athena Bitcoin Global",
+          "symbol": "ABIT",
+          "country": "US",
+          "holdings": 9,
+          "entry": 0,
+          "providerMark": 459921.065071241,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "GSTechnologies",
+          "symbol": "GST.L",
+          "country": "AU",
+          "holdings": 8.8,
+          "entry": 999617.9,
+          "providerMark": 449700.5969585468,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Jasmine International PCL",
+          "symbol": "JAS.BK",
+          "country": "TH",
+          "holdings": 8.66,
+          "entry": 0,
+          "providerMark": 442546.26927966083,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Cathedra Bitcoin (acquired by Sphere 3D Corp)",
+          "symbol": "CBIT.V",
+          "country": "CA",
+          "holdings": 7.57,
+          "entry": 0,
+          "providerMark": 386844.71806547715,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Refine Group",
+          "symbol": "REFINE.ST",
+          "country": "SE",
+          "holdings": 7.18,
+          "entry": 829902.15,
+          "providerMark": 366914.8052457234,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Where Food Comes From",
+          "symbol": "WFCF.US",
+          "country": "US",
+          "holdings": 7.007874015748,
+          "entry": 178000,
+          "providerMark": 358118.764578655,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Al Abraaj Restaurants Group",
+          "symbol": "ABRAAJ.BH",
+          "country": "BH",
+          "holdings": 7,
+          "entry": 684200,
+          "providerMark": 357716.38394429855,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Autris",
+          "symbol": "AUTR.US",
+          "country": "PA",
+          "holdings": 6.98598661,
+          "entry": 357321,
+          "providerMark": 357000.26691606984,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "GreenMerc",
+          "symbol": "GMERCB.SE",
+          "country": "SE",
+          "holdings": 6.2,
+          "entry": 0,
+          "providerMark": 316834.51149352157,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "OneMedNet Corporation",
+          "symbol": "ONMD.US",
+          "country": "US",
+          "holdings": 6,
+          "entry": 653000,
+          "providerMark": 306614.04338082735,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Quantum Solutions",
+          "symbol": "2338.T",
+          "country": "JP",
+          "holdings": 5.07,
+          "entry": 458358.42,
+          "providerMark": 259088.8666567991,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Pioneer AI Foundry Inc",
+          "symbol": "JPEG.NE",
+          "country": "CA",
+          "holdings": 5.03,
+          "entry": 0,
+          "providerMark": 257044.77303426026,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Tap Global",
+          "symbol": "TAP.L",
+          "country": "GB",
+          "holdings": 5,
+          "entry": 0,
+          "providerMark": 255511.70281735613,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Green Minerals AS",
+          "symbol": "GEM.OL",
+          "country": "NO",
+          "holdings": 4,
+          "entry": 416784.75,
+          "providerMark": 204409.3622538849,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "TeraWulf",
+          "symbol": "WULF.US",
+          "country": "US",
+          "holdings": 4,
+          "entry": 0,
+          "providerMark": 204409.3622538849,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Banxa Holdings (acquired by OSL Group)",
+          "symbol": "BNXA.V",
+          "country": "CA",
+          "holdings": 4,
+          "entry": 0,
+          "providerMark": 204409.3622538849,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bit Digital",
+          "symbol": "BTBT.US",
+          "country": "US",
+          "holdings": 3.9999999999999996,
+          "entry": 348410,
+          "providerMark": 204409.36225388487,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "333D",
+          "symbol": "T3D.AX",
+          "country": "AU",
+          "holdings": 2.01830401,
+          "entry": 241113.99,
+          "providerMark": 103140.05887963963,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "GameStop Corp.",
+          "symbol": "GME.US",
+          "country": "US",
+          "holdings": 1,
+          "entry": 0,
+          "providerMark": 51102.340563471225,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Phunware",
+          "symbol": "PHUN.US",
+          "country": "US",
+          "holdings": 0.82,
+          "entry": 0,
+          "providerMark": 41903.9192620464,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Satsuma Technology",
+          "symbol": "SATS.L",
+          "country": "GB",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "KULR Technology Group",
+          "symbol": "KULR.US",
+          "country": "US",
+          "holdings": 0,
+          "entry": 186876608,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Keel Infrastructure (formerly Bitfarms)",
+          "symbol": "KEEL.US",
+          "country": "US",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Bitdeer Technologies Group",
+          "symbol": "BTDR.US",
+          "country": "SG",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Gyet Co.",
+          "symbol": "7603.T",
+          "country": "JP",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Sequans Communications S.A.",
+          "symbol": "SQNS.US",
+          "country": "FR",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "K Wave Media",
+          "symbol": "KWM.US",
+          "country": "US",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        },
+        {
+          "name": "Semler Scientific (acquired by Strive)",
+          "symbol": "SMLR.US",
+          "country": "US",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-bitcoin"
+        }
+      ]
+    },
+    "ethereum": {
+      "source": "treasury-ethereum",
+      "totalHoldings": 8140954.229976,
+      "providerValue": 12708868758.924923,
+      "marketCapDominance": 6.66,
+      "companies": [
+        {
+          "name": "BitMine Immersion",
+          "symbol": "BMNR.US",
+          "country": "US",
+          "holdings": 6093204,
+          "entry": 0,
+          "providerMark": 9512119558.690193,
+          "supplyShare": 4.983,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "SharpLink",
+          "symbol": "SBET.US",
+          "country": "US",
+          "holdings": 888938,
+          "entry": 0,
+          "providerMark": 1387723853.7004411,
+          "supplyShare": 0.727,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "The Ether Machine",
+          "symbol": "ETHM.US",
+          "country": "US",
+          "holdings": 496712,
+          "entry": 0,
+          "providerMark": 775418635.2920604,
+          "supplyShare": 0.406,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Coinbase Global",
+          "symbol": "COIN.US",
+          "country": "US",
+          "holdings": 152649,
+          "entry": 346292000,
+          "providerMark": 238300824.74089155,
+          "supplyShare": 0.125,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Bit Digital",
+          "symbol": "BTBT.US",
+          "country": "US",
+          "holdings": 128636.75,
+          "entry": 450300476,
+          "providerMark": 200815227.2008849,
+          "supplyShare": 0.105,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Galaxy Digital Holdings Ltd",
+          "symbol": "GLXY.US",
+          "country": "US",
+          "holdings": 97764,
+          "entry": 158183000,
+          "providerMark": 152619681.94988844,
+          "supplyShare": 0.08,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "BTCS",
+          "symbol": "BTCS.US",
+          "country": "US",
+          "holdings": 70787,
+          "entry": 215218888,
+          "providerMark": 110505804.04020655,
+          "supplyShare": 0.058,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Forum Markets (formerly ETHZilla)",
+          "symbol": "FRMM.US",
+          "country": "US",
+          "holdings": 69802,
+          "entry": 0,
+          "providerMark": 108968117.50200598,
+          "supplyShare": 0.057,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "FG Nexus",
+          "symbol": "FGNX.US",
+          "country": "US",
+          "holdings": 40093,
+          "entry": 157711000,
+          "providerMark": 62589305.96555866,
+          "supplyShare": 0.033,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Yueda Digital Holding",
+          "symbol": "YDKG.US",
+          "country": "KY",
+          "holdings": 19928.91,
+          "entry": 0,
+          "providerMark": 31111082.87107679,
+          "supplyShare": 0.016,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Parataxis Ethereum, Inc.",
+          "symbol": "290560.KQ",
+          "country": "KR",
+          "holdings": 11729,
+          "entry": 0,
+          "providerMark": 18310178.07772024,
+          "supplyShare": 0.01,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Bullish",
+          "symbol": "BLSH.US",
+          "country": "US",
+          "holdings": 11600,
+          "entry": 0,
+          "providerMark": 18108795.77982392,
+          "supplyShare": 0.009,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Eightco Holdings",
+          "symbol": "ORBS.US",
+          "country": "US",
+          "holdings": 11068,
+          "entry": 0,
+          "providerMark": 17278288.93888717,
+          "supplyShare": 0.009,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Intchains",
+          "symbol": "ICG.US",
+          "country": "CN",
+          "holdings": 8816,
+          "entry": 0,
+          "providerMark": 13762684.79266618,
+          "supplyShare": 0.007,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "KR1 plc",
+          "symbol": "KR1.L",
+          "country": "GB",
+          "holdings": 6219,
+          "entry": 0,
+          "providerMark": 9708500.082303876,
+          "supplyShare": 0.005,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Quantum Solutions",
+          "symbol": "2338.T",
+          "country": "JP",
+          "holdings": 5764.8,
+          "entry": 21300382.660000004,
+          "providerMark": 8999447.061338702,
+          "supplyShare": 0.005,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Def Consulting",
+          "symbol": "4833.T",
+          "country": "JP",
+          "holdings": 4571.142496,
+          "entry": 20591620.61,
+          "providerMark": 7136024.6500464305,
+          "supplyShare": 0.004,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Canaan",
+          "symbol": "CAN.US",
+          "country": "US",
+          "holdings": 3952,
+          "entry": 0,
+          "providerMark": 6169479.389815874,
+          "supplyShare": 0.003,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "SOS Limited",
+          "symbol": "SOS.US",
+          "country": "CN",
+          "holdings": 2949.79,
+          "entry": 0,
+          "providerMark": 4604926.267531621,
+          "supplyShare": 0.002,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "TORICO Co.,Ltd.",
+          "symbol": "7138.T",
+          "country": "JP",
+          "holdings": 2773.3241,
+          "entry": 7268000,
+          "providerMark": 4329444.806738274,
+          "supplyShare": 0.002,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Gemini Space Station",
+          "symbol": "GEMI.US",
+          "country": "US",
+          "holdings": 2741,
+          "entry": 9590000,
+          "providerMark": 4278983.554525635,
+          "supplyShare": 0.002,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "BTC Digital",
+          "symbol": "BTCT.US",
+          "country": "SG",
+          "holdings": 2135,
+          "entry": 6000000,
+          "providerMark": 3332955.0853382824,
+          "supplyShare": 0.002,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Circle Internet Group",
+          "symbol": "CRCL.US",
+          "country": "US",
+          "holdings": 1744,
+          "entry": 4520000,
+          "providerMark": 2722563.7793114586,
+          "supplyShare": 0.001,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "The Brooker Group",
+          "symbol": "BTC.BK",
+          "country": "TH",
+          "holdings": 1444.2,
+          "entry": 0,
+          "providerMark": 2254545.0745880785,
+          "supplyShare": 0.001,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Exodus Movement",
+          "symbol": "EXOD.US",
+          "country": "US",
+          "holdings": 1433,
+          "entry": 0,
+          "providerMark": 2237060.7200420415,
+          "supplyShare": 0.001,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "GameSquare Holdings",
+          "symbol": "GAME.US",
+          "country": "US",
+          "holdings": 1343.3100000000002,
+          "entry": 3985640,
+          "providerMark": 2097045.3843961444,
+          "supplyShare": 0.001,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "DigiPowerX",
+          "symbol": "DGX.V",
+          "country": "US",
+          "holdings": 1000,
+          "entry": 0,
+          "providerMark": 1561103.0844675796,
+          "supplyShare": 0.001,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Cosmos Health",
+          "symbol": "COSM.US",
+          "country": "US",
+          "holdings": 474.85,
+          "entry": 2000000,
+          "providerMark": 741289.7996594302,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "iPower",
+          "symbol": "IPW.US",
+          "country": "US",
+          "holdings": 301.1,
+          "entry": 883600,
+          "providerMark": 470048.1387331882,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "NOMAD Power Solutions (formerly LIXTE Biotechnology)",
+          "symbol": "NMAD.US",
+          "country": "US",
+          "holdings": 300,
+          "entry": 0,
+          "providerMark": 468330.9253402738,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Blue Star Capital",
+          "symbol": "BLU.L",
+          "country": "GB",
+          "holdings": 72.03338,
+          "entry": 268824.25,
+          "providerMark": 112451.53170262525,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Phunware",
+          "symbol": "PHUN.US",
+          "country": "US",
+          "holdings": 8.02,
+          "entry": 0,
+          "providerMark": 12520.046737429988,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Bitmax Co",
+          "symbol": "377030.KQ",
+          "country": "KR",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "Remixpoint",
+          "symbol": "3825.T",
+          "country": "JP",
+          "holdings": 0,
+          "entry": 4097842.87,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        },
+        {
+          "name": "DeFi Technologies",
+          "symbol": "DEFI.NE",
+          "country": "CA",
+          "holdings": 0,
+          "entry": 0,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-ethereum"
+        }
+      ]
+    },
+    "solana": {
+      "source": "treasury-solana",
+      "totalHoldings": 18822495.38,
+      "providerValue": 1216572516.4305258,
+      "marketCapDominance": 3.17,
+      "companies": [
+        {
+          "name": "Forward Industries",
+          "symbol": "FWDI.US",
+          "country": "US",
+          "holdings": 8727694,
+          "entry": 0,
+          "providerMark": 564105472.6196247,
+          "supplyShare": 1.472,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "DeFi Development Corp.",
+          "symbol": "DFDV.US",
+          "country": "US",
+          "holdings": 2600948,
+          "entry": 0,
+          "providerMark": 168109583.21855322,
+          "supplyShare": 0.439,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Upexi",
+          "symbol": "UPXI.US",
+          "country": "US",
+          "holdings": 2173204,
+          "entry": 325341218,
+          "providerMark": 140462792.2929996,
+          "supplyShare": 0.366,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Solana Company",
+          "symbol": "HSDT.US",
+          "country": "US",
+          "holdings": 2064717,
+          "entry": 455149000,
+          "providerMark": 133450847.28116885,
+          "supplyShare": 0.348,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Galaxy Digital Holdings Ltd",
+          "symbol": "GLXY.US",
+          "country": "US",
+          "holdings": 760835,
+          "entry": 96870000,
+          "providerMark": 49175783.11757403,
+          "supplyShare": 0.128,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Yueda Digital Holding",
+          "symbol": "YDKG.US",
+          "country": "KY",
+          "holdings": 749965,
+          "entry": 0,
+          "providerMark": 48473211.912926465,
+          "supplyShare": 0.126,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "SOL Strategies",
+          "symbol": "HODL.CN",
+          "country": "CA",
+          "holdings": 533040,
+          "entry": 0,
+          "providerMark": 34452488.95357293,
+          "supplyShare": 0.09,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Phoenix Group PLC",
+          "symbol": "PHX.AD",
+          "country": "AE",
+          "holdings": 508074,
+          "entry": 0,
+          "providerMark": 32838837.371674944,
+          "supplyShare": 0.086,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "BitGo Holdings",
+          "symbol": "BTGO.US",
+          "country": "US",
+          "holdings": 318375,
+          "entry": 34833000,
+          "providerMark": 20577838.75617924,
+          "supplyShare": 0.054,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "DeFi Technologies",
+          "symbol": "DEFI.NE",
+          "country": "CA",
+          "holdings": 61000,
+          "entry": 0,
+          "providerMark": 3942671.8936063875,
+          "supplyShare": 0.01,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "KIDZ AI Inc (formerly Classover Holdings)",
+          "symbol": "KIDZ.US",
+          "country": "US",
+          "holdings": 57793,
+          "entry": 8550000,
+          "providerMark": 3735390.766347442,
+          "supplyShare": 0.01,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "WIZE Inc (formerly Mobcast Holdings Inc.)",
+          "symbol": "3664.T",
+          "country": "JP",
+          "holdings": 50811.67,
+          "entry": 5796190.66,
+          "providerMark": 3284159.724200047,
+          "supplyShare": 0.009,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "SOLAI Limited (formerly BIT Mining)",
+          "symbol": "SLAI.US",
+          "country": "US",
+          "holdings": 44412,
+          "entry": 0,
+          "providerMark": 2870523.6744073257,
+          "supplyShare": 0.007,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Torrent Capital",
+          "symbol": "TORR.V",
+          "country": "CA",
+          "holdings": 40039,
+          "entry": 6483925.95,
+          "providerMark": 2587879.343411576,
+          "supplyShare": 0.007,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Neptune Digital Assets",
+          "symbol": "NDA.V",
+          "country": "CA",
+          "holdings": 33312,
+          "entry": 0,
+          "providerMark": 2153086.657701901,
+          "supplyShare": 0.006,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Exodus Movement",
+          "symbol": "EXOD.US",
+          "country": "US",
+          "holdings": 20673,
+          "entry": 0,
+          "providerMark": 1336177.9681397516,
+          "supplyShare": 0.003,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "DigitalX",
+          "symbol": "DCC.AX",
+          "country": "AU",
+          "holdings": 20423,
+          "entry": 0,
+          "providerMark": 1320019.4767725123,
+          "supplyShare": 0.003,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Linekong Interactive Group Co., Ltd",
+          "symbol": "8267.HK",
+          "country": "CN",
+          "holdings": 18205,
+          "entry": 3003825,
+          "providerMark": 1176661.3413623653,
+          "supplyShare": 0.003,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "The Brooker Group",
+          "symbol": "BTC.BK",
+          "country": "TH",
+          "holdings": 14706,
+          "entry": 0,
+          "providerMark": 950507.0961864841,
+          "supplyShare": 0.002,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "DevvStream",
+          "symbol": "DEVS",
+          "country": "CA",
+          "holdings": 12127.64,
+          "entry": 0,
+          "providerMark": 783857.4649799437,
+          "supplyShare": 0.002,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Lion Group Holding",
+          "symbol": "LGHL.US",
+          "country": "SG",
+          "holdings": 10820,
+          "entry": 0,
+          "providerMark": 699339.5063741165,
+          "supplyShare": 0.002,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Pioneer AI Foundry Inc",
+          "symbol": "JPEG.NE",
+          "country": "CA",
+          "holdings": 1321.0700000000002,
+          "entry": 0,
+          "providerMark": 85385.99276207526,
+          "supplyShare": 0,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "Remixpoint",
+          "symbol": "3825.T",
+          "country": "JP",
+          "holdings": 0,
+          "entry": 2576063.18,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-solana"
+        },
+        {
+          "name": "SkyAI Inc (formerly Sharps Technology)",
+          "symbol": "SKYA.US",
+          "country": "US",
+          "holdings": 0,
+          "entry": 403063288,
+          "providerMark": 0,
+          "supplyShare": 0,
+          "source": "treasury-solana"
+        }
+      ]
+    }
+  },
+  "prices": {
+    "bitcoin": {
+      "usd": 51029,
+      "updatedAt": "2026-12-04T15:24:15.000Z",
+      "source": "spot"
+    },
+    "ethereum": {
+      "usd": 1558.53,
+      "updatedAt": "2026-12-04T15:24:07.000Z",
+      "source": "spot"
+    },
+    "solana": {
+      "usd": 64.5,
+      "updatedAt": "2026-12-04T15:23:55.000Z",
+      "source": "spot"
+    }
+  }
+}

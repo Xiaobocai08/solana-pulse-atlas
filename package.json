@@ -1,0 +1,14 @@
+{
+  "name": "solana-pulse-atlas",
+  "version": "1.0.0",
+  "description": "An editorial field journal of Solana market liquidity, narrative breadth and treasury exposure.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=22.0.0" },
+  "scripts": {
+    "start": "node --v8-pool-size=1 src/server.mjs",
+    "capture": "node --v8-pool-size=1 scripts/capture.mjs",
+    "test": "node --v8-pool-size=1 --test --test-concurrency=1"
+  }
+}

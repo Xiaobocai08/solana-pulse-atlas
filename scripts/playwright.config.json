@@ -1,0 +1,24 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "launchOptions": {
+      "headless": true,
+      "args": [
+        "--disable-gpu",
+        "--renderer-process-limit=1",
+        "--num-raster-threads=1",
+        "--js-flags=--single-threaded"
+      ]
+    },
+    "contextOptions": {
+      "viewport": {
+        "width": 1440,
+        "height": 960
+      },
+      "permissions": [
+        "clipboard-read",
+        "clipboard-write"
+      ]
+    }
+  }
+}
